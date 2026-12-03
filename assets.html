@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Lakes 10K 2027 – promo assets</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  /* Colours from the Couch 2 5K poster. Change here only. */
+  :root { --maroon:#660000; --yellow:#fcf427; --white:#ffffff; --deep:#3d0000; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:#222; font-family:Montserrat, sans-serif; color:var(--white); padding:40px; display:flex; flex-direction:column; gap:40px; align-items:flex-start; }
+  .art { position:relative; overflow:hidden; background:var(--maroon); display:flex; flex-direction:column; align-items:center; text-align:center; }
+  .art > .label { display:none; }
+  .logo { display:block; width:78%; }
+  .photo { width:100%; background-size:cover; background-position:center; }
+  .h { font-weight:700; text-transform:uppercase; line-height:.92; letter-spacing:-.01em; }
+  .y { color:var(--yellow); }
+  .rule { height:4px; background:var(--yellow); }
+  .meta { font-weight:500; text-transform:uppercase; letter-spacing:.08em; }
+  .url { font-weight:600; color:var(--yellow); letter-spacing:.06em; text-transform:uppercase; }
+  .qr { background:var(--yellow); padding:3%; }
+  .qr img { display:block; width:100%; }
+  .row { display:flex; width:100%; align-items:center; justify-content:space-around; }
+  .row > div + div { border-left:3px solid var(--yellow); }
+  .row > div { flex:1; padding:0 2%; }
+  .shade { position:absolute; inset:0; background:linear-gradient(180deg, rgba(102,0,0,.0) 35%, rgba(61,0,0,.92) 100%); }
+  .tbc { display:inline-block; background:var(--yellow); color:var(--maroon); font-weight:700; padding:.15em .5em; }
+  .notif { background:var(--maroon); border-radius:28px; text-align:left; box-shadow:0 10px 40px rgba(0,0,0,.4); }
+  .notif .top { display:flex; justify-content:space-between; font-weight:600; text-transform:uppercase; letter-spacing:.04em; opacity:.95; }
+  .notif .dot { display:inline-block; width:1.2em; height:1.2em; border-radius:.3em; background:var(--yellow); vertical-align:-.2em; margin-right:.5em; }
+</style>
+</head>
+<body>
+
+<!-- 1. A4 POSTER — save the date (print: render at 2x = 2480x3508) -->
+<section class="art" id="poster-a4" style="width:1240px;height:1754px;padding:70px 0 60px;">
+  <img class="logo" src="assets/lakes10k-logo.png" style="width:86%">
+  <div class="h" style="font-size:124px;margin-top:30px;">Back for<br><span class="y">2027</span></div>
+  <div class="photo" style="height:470px;margin-top:50px;background-image:url(assets/photo-poster.jpg)"></div>
+  <div class="row" style="margin-top:60px;height:190px;">
+    <div><div class="meta" style="font-size:40px" data-k="date"></div><div class="meta y" style="font-size:34px;margin-top:14px" data-k="time"></div></div>
+    <div style="flex:0 0 260px"><div class="qr" style="width:200px;margin:auto"><img src="assets/qr.svg"></div></div>
+    <div><div class="meta" style="font-size:40px" data-k="fee"></div><div class="meta y" style="font-size:24px;margin-top:14px;line-height:1.4" data-k="earlybird"></div></div>
+  </div>
+  <div class="rule" style="width:80%;margin-top:60px"></div>
+  <div class="url" style="font-size:34px;margin-top:28px" data-k="url"></div>
+  <div class="h y" style="font-size:64px;margin-top:22px;" data-k="place"></div>
+</section>
+
+<!-- 2. INSTAGRAM / FACEBOOK FEED 4:5 — save the date -->
+<section class="art" id="feed-save-the-date" style="width:1080px;height:1350px;padding:60px 0;">
+  <img class="logo" src="assets/lakes10k-logo.png">
+  <div class="h" style="font-size:132px;margin-top:20px">Save<br>the date</div>
+  <div class="photo" style="height:470px;margin-top:40px;background-image:url(assets/photo-road.jpg)"></div>
+  <div style="margin-top:44px"><span class="tbc" style="font-size:56px" data-k="date"></span></div>
+  <div class="meta" style="font-size:32px;margin-top:30px" data-k="place"></div>
+</section>
+
+<!-- 3. STORY 9:16 — notification style, as 2026 -->
+<section class="art" id="story-back" style="width:1080px;height:1920px;background:url(assets/photo-finish.jpg) center 70%/cover;">
+  <div style="position:absolute;inset:0;background:linear-gradient(180deg,var(--maroon) 0%,var(--maroon) 22%,rgba(102,0,0,0) 45%)"></div>
+  <img class="logo" src="assets/lakes10k-logo.png" style="position:absolute;top:90px;width:70%">
+  <div class="notif" style="position:absolute;top:420px;left:70px;right:70px;padding:40px 46px;">
+    <div class="top" style="font-size:30px"><span><span class="dot"></span>The Lakes 10K</span><span style="opacity:.7">now</span></div>
+    <div style="font-size:50px;font-weight:500;margin-top:22px;line-height:1.25">We're back for <b class="y" style="font-weight:700">2027</b>! 🏃 Date announced soon. Turn on notifications so you don't miss early bird entries.</div>
+  </div>
+</section>
+
+<!-- 4. FACEBOOK EVENT COVER 1920x1005 -->
+<section class="art" id="fb-event-cover" style="width:1920px;height:1005px;flex-direction:row;">
+  <div style="flex:0 0 46%;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:60px">
+    <img class="logo" src="assets/lakes10k-logo.png" style="width:100%">
+    <div class="rule" style="width:70%;margin:46px 0 36px"></div>
+    <div class="meta" style="font-size:46px" data-k="date"></div>
+    <div class="meta y" style="font-size:34px;margin-top:16px" data-k="place"></div>
+  </div>
+  <div class="photo" style="flex:1;height:100%;background-image:url(assets/photo-start.jpg)"></div>
+</section>
+
+<!-- 5. FEED 1:1 — entries open / early bird -->
+<section class="art" id="feed-early-bird" style="width:1080px;height:1080px;justify-content:center;background:url(assets/photo-start.jpg) center/cover;">
+  <div style="position:absolute;inset:0;background:rgba(102,0,0,.82)"></div>
+  <div style="position:relative;display:flex;flex-direction:column;align-items:center">
+    <img class="logo" src="assets/lakes10k-logo.png" style="width:70%">
+    <div class="h" style="font-size:120px;margin-top:30px">Entries<br><span class="y">open</span></div>
+    <div class="meta" style="font-size:40px;margin-top:36px">Early bird · first 50 entries</div>
+    <div class="url" style="font-size:34px;margin-top:40px" data-k="url"></div>
+  </div>
+</section>
+
+<!-- 6. STORY 9:16 — countdown -->
+<section class="art" id="story-countdown" style="width:1080px;height:1920px;justify-content:space-between;padding:110px 0 120px;">
+  <img class="logo" src="assets/lakes10k-logo.png" style="width:80%">
+  <div>
+    <div class="h y" style="font-size:520px;line-height:.85" data-k="countdown"></div>
+    <div class="h" style="font-size:120px">Weeks<br>to go</div>
+  </div>
+  <div class="photo" style="height:520px;background-image:url(assets/photo-road.jpg)"></div>
+  <div class="url" style="font-size:36px" data-k="url"></div>
+</section>
+
+<!-- 7. FEED 4:5 — race week (2026 had this; same layout, new colours) -->
+<section class="art" id="feed-race-week" style="width:1080px;height:1350px;padding:60px 0;">
+  <img class="logo" src="assets/lakes10k-logo.png">
+  <div class="photo" style="position:relative;height:820px;margin-top:40px;background-image:url(assets/photo-start.jpg)">
+    <div class="shade"></div>
+    <div class="h" style="position:absolute;bottom:40px;width:100%;font-size:190px">Race <span class="y">week</span></div>
+  </div>
+  <div class="meta" style="font-size:36px;margin-top:50px"><span data-k="date"></span> · <span class="y" data-k="time"></span></div>
+</section>
+
+<!-- 8. FEED 1:1 — engagement: tag a running buddy -->
+<section class="art" id="feed-tag-a-friend" style="width:1080px;height:1080px;">
+  <div class="photo" style="height:560px;background-image:url(assets/photo-poster.jpg)"></div>
+  <div class="h" style="font-size:110px;margin-top:50px">Tag your<br><span class="y">running buddy</span></div>
+  <div class="meta" style="font-size:34px;margin-top:36px">10K together at The Lakes 2027</div>
+</section>
+
+<!-- 9. PROFILE / EVENT AVATAR 1:1 — logo only -->
+<section class="art" id="avatar" style="width:1080px;height:1080px;justify-content:center;">
+  <img class="logo" src="assets/lakes10k-logo.png" style="width:90%">
+  <div class="h y" style="font-size:150px;margin-top:40px">2027</div>
+</section>
+
+<script>
+  // Race details: update here when confirmed, then re-run render.mjs.
+  const RACE = {
+    date: 'Date TBC 2027',
+    time: 'Start time TBC',
+    fee: 'Entries €TBC',
+    earlybird: 'Early bird pricing<br>for first 50 entries',
+    place: 'Blessington, Co. Wicklow',
+    url: 'lakeshorestriders.ie',
+    countdown: '8',
+  };
+  for (const el of document.querySelectorAll('[data-k]')) el.innerHTML = RACE[el.dataset.k];
+</script>
+</body>
+</html>
