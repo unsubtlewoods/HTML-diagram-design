@@ -28,7 +28,7 @@
 <body>
 
 <!-- 1. A4 POSTER (render at 2x = 2480x3508, print-ready at 300 dpi) -->
-<section class="art" id="poster-a4" style="width:1240px;height:1754px;" data-route="M120 1180 C 300 1000, 520 1240, 660 1060 S 980 860, 1120 1000" data-lakes="0.25,0.62 0.8,0.35">
+<section class="art" id="poster-a4" style="width:1240px;height:1754px;" data-box="170,770,900" data-lakes="0.25,0.62 0.8,0.35">
   <svg class="topo"></svg>
   <img class="logo" src="assets/lakes10k-logo.png" style="top:100px;width:74%">
   <div class="abs center" style="top:520px">
@@ -46,7 +46,7 @@
 </section>
 
 <!-- 2. FEED 4:5 – save the date -->
-<section class="art" id="feed-save-the-date" style="width:1080px;height:1350px;" data-route="M90 860 C 260 700, 420 940, 560 800 S 860 620, 990 760" data-lakes="0.25,0.62 0.8,0.35">
+<section class="art" id="feed-save-the-date" style="width:1080px;height:1350px;" data-box="140,600,800" data-lakes="0.25,0.62 0.8,0.35">
   <svg class="topo"></svg>
   <img class="logo" src="assets/lakes10k-logo.png" style="top:70px;width:70%">
   <div class="abs center head" style="top:400px;font-size:130px">Save the date</div>
@@ -57,10 +57,10 @@
 </section>
 
 <!-- 3. STORY 9:16 – we're back -->
-<section class="art" id="story-back" style="width:1080px;height:1920px;" data-route="M540 1800 C 300 1640, 820 1480, 560 1300 S 300 1020, 560 900" data-lakes="0.25,0.62 0.8,0.35">
+<section class="art" id="story-back" style="width:1080px;height:1920px;" data-box="90,950,900" data-lakes="0.25,0.62 0.8,0.35">
   <svg class="topo"></svg>
   <img class="logo" src="assets/lakes10k-logo.png" style="top:110px;width:74%">
-  <div class="circle" style="width:300px;height:300px;right:70px;top:1020px;background-image:url(assets/photo-finish.jpg)"></div>
+  <div class="circle" style="width:300px;height:300px;left:390px;top:1560px;background-image:url(assets/photo-finish.jpg)"></div>
   <div class="abs" style="left:80px;top:470px">
     <div class="head" style="font-size:140px">We're<br><span class="y">back.</span></div>
     <div class="mono" style="font-size:28px;margin-top:30px;opacity:.85">2027 date · coming soon</div>
@@ -68,7 +68,7 @@
 </section>
 
 <!-- 4. FACEBOOK EVENT COVER 1920x1005 -->
-<section class="art" id="fb-event-cover" style="width:1920px;height:1005px;" data-route="M960 760 C 1160 560, 1300 860, 1460 660 S 1720 420, 1840 560" data-lakes="0.72,0.55 0.15,0.3">
+<section class="art" id="fb-event-cover" style="width:1920px;height:1005px;" data-box="1040,230,800" data-lakes="0.72,0.55 0.15,0.3">
   <svg class="topo"></svg>
   <img class="logo" src="assets/lakes10k-logo.png" style="left:90px;transform:none;top:150px;width:46%">
   <div class="abs" style="left:110px;bottom:150px">
@@ -79,7 +79,7 @@
 </section>
 
 <!-- 5. FEED 1:1 – entries open / early bird -->
-<section class="art" id="feed-early-bird" style="width:1080px;height:1080px;" data-route="M90 900 C 260 780, 420 960, 560 860 S 860 720, 990 820" data-lakes="0.3,0.7 0.85,0.3">
+<section class="art" id="feed-early-bird" style="width:1080px;height:1080px;" data-box="250,690,580" data-lakes="0.3,0.7 0.85,0.3">
   <svg class="topo"></svg>
   <img class="logo" src="assets/lakes10k-logo.png" style="top:60px;width:62%">
   <div class="abs center" style="top:350px">
@@ -90,7 +90,7 @@
 </section>
 
 <!-- 6. STORY 9:16 – countdown -->
-<section class="art" id="story-countdown" style="width:1080px;height:1920px;" data-route="M120 1640 C 320 1460, 520 1720, 680 1520 S 900 1320, 980 1440" data-lakes="0.7,0.3 0.2,0.8">
+<section class="art" id="story-countdown" style="width:1080px;height:1920px;" data-box="110,1180,860" data-lakes="0.7,0.3 0.2,0.8">
   <svg class="topo"></svg>
   <img class="logo" src="assets/lakes10k-logo.png" style="top:110px;width:74%">
   <div class="abs center" style="top:430px">
@@ -102,7 +102,7 @@
 </section>
 
 <!-- 7. FEED 4:5 – race week -->
-<section class="art" id="feed-race-week" style="width:1080px;height:1350px;" data-route="M90 1060 C 260 900, 420 1140, 560 1000 S 860 820, 990 960" data-lakes="0.3,0.7 0.8,0.3">
+<section class="art" id="feed-race-week" style="width:1080px;height:1350px;" data-box="180,810,720" data-lakes="0.3,0.7 0.8,0.3">
   <svg class="topo"></svg>
   <img class="logo" src="assets/lakes10k-logo.png" style="top:70px;width:70%">
   <div class="circle" style="width:340px;height:340px;right:80px;top:400px;background-image:url(assets/photo-start.jpg)"></div>
@@ -130,6 +130,7 @@
   <div class="abs center mono y" style="top:720px;font-size:80px">2027</div>
 </section>
 
+<script src="assets/route.js"></script>
 <script>
   // Race details: update here when confirmed, then run: node render.js
   const RACE = {
@@ -160,15 +161,27 @@
         svg.append(mk('path', { d: d + 'Z', fill: 'none', stroke: 'var(--contour)', 'stroke-width': 2 }));
       }
     });
-    if (!art.dataset.route) continue;
-    const route = mk('path', { d: art.dataset.route, fill: 'none', stroke: 'var(--yellow)', 'stroke-width': 7, 'stroke-linecap': 'round' });
+    // Real course (assets/route.js, traced from the 2026 GPX) fitted north-up into data-box="x,y,width".
+    let d = art.dataset.route, idx = null;
+    if (art.dataset.box) {
+      const [bx, by, bw] = art.dataset.box.split(',').map(Number), bh = bw / ROUTE.aspect;
+      const P = ROUTE.pts.map(([u, v]) => [bx + u * bw, by + v * bh]);
+      d = 'M' + P.map(p => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join('L');
+      idx = k => P[k === 10 ? P.length - 1 : 40 * k];  // points every 25 m; km 10 = finish
+      const cx = P.reduce((t, p) => t + p[0], 0) / P.length, cy = P.reduce((t, p) => t + p[1], 0) / P.length;
+      art.out = p => { const dx = p.x - cx, dy = p.y - cy, n = Math.hypot(dx, dy) || 1; return { x: p.x + dx / n * 34, y: p.y + dy / n * 34 + 8 }; };  // label pushed away from loop centre
+    }
+    if (!d) continue;
+    const route = mk('path', { d, fill: 'none', stroke: 'var(--yellow)', 'stroke-width': 7, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
     svg.append(route);
     const L = route.getTotalLength(), labels = !art.dataset.nolabels;
     for (let km = 0; km <= 10; km++) {
-      const p = route.getPointAtLength(L * km / 10), end = km === 0 || km === 10;
+      const end = km === 0 || km === 10;
       if (!labels && !end) continue;
+      let p = idx ? idx(km) : route.getPointAtLength(L * km / 10); if (idx) p = { x: p[0], y: p[1] };
       svg.append(mk('circle', { cx: p.x, cy: p.y, r: end ? 20 : 11, fill: end ? 'var(--yellow)' : 'var(--maroon)', stroke: 'var(--yellow)', 'stroke-width': 5 }));
-      if (labels && !end) { const t = mk('text', { x: p.x, y: p.y - 26, fill: 'var(--yellow)', 'font-size': 24, 'text-anchor': 'middle', 'font-family': 'Space Mono' }); t.textContent = km; svg.append(t); }
+      if (labels && end && idx) { const t = mk('text', { x: p.x + (km ? 30 : -30), y: p.y + (km ? 44 : 8), fill: 'var(--yellow)', 'font-size': 22, 'text-anchor': km ? 'start' : 'end', 'font-family': 'Space Mono' }); t.textContent = km ? 'FINISH' : 'START'; svg.append(t); }
+      if (labels && !end) { const q = art.out ? art.out(p) : { x: p.x, y: p.y - 26 }; const t = mk('text', { x: q.x, y: q.y, fill: 'var(--yellow)', 'font-size': 24, 'text-anchor': 'middle', 'font-family': 'Space Mono' }); t.textContent = km; svg.append(t); }
     }
   }
 </script>
