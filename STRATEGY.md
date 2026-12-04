@@ -36,17 +36,17 @@
 
 ## 4. Timeline
 
-The date is TBC. These phases count back from race day (R) and assume September, as in 2026.
+**Race day (R): Saturday 11 September 2027.** These phases count back from race day.
 
 | Phase | When | Message | Assets in this pack |
 |---|---|---|---|
-| 0. Teaser | **Now → Jan** | "Back for 2027" | `poster-a4`, `story-back`, `avatar` |
-| 1. Date announce | As soon as the date is fixed | "Save the date" | `feed-save-the-date`, `fb-event-cover` |
-| 2. Entries open | R−24 wks (≈ March) | "Entries open, early bird for the first 50" | `feed-early-bird`, email blast, poster reprint with QR |
-| 3. Build | R−20 → R−9 wks | Course, training, faces from 2026 | `feed-tag-a-friend`, photo posts, a 10-week 10K plan for C25K grads |
-| 4. Countdown | R−8 → R−1 wks | "X weeks to go", price rise and sell-out warnings | `story-countdown` (change `countdown` in assets.html), championship reminder |
-| 5. Race week | R−7 days | Logistics: parking, bib pickup, start time | `feed-race-week` |
-| 6. Race day | R | Live stories, start and finish clips | Phone footage |
+| 0. Teaser | **Now**, alongside the date announcement | "Back for 2027" | `poster-a4`, `story-back`, `avatar` |
+| 1. Date announce | **Now** (date confirmed) | "Save the date" | `feed-save-the-date`, `fb-event-cover` |
+| 2. Entries open | R−24 wks · Sat 27 Mar 2027 | "Entries open, early bird for the first 50" | `feed-early-bird`, email blast, poster reprint with QR |
+| 3. Build | R−20 → R−9 wks · 24 Apr → 10 Jul | Course, training, faces from 2026 | `feed-tag-a-friend`, photo posts, a 10-week 10K plan for C25K grads |
+| 4. Countdown | R−8 → R−1 wks · 17 Jul → 4 Sep | "X weeks to go", price rise and sell-out warnings | `story-countdown` (change `countdown` in assets.html), championship reminder |
+| 5. Race week | R−7 days · from Sat 4 Sep | Logistics: parking, bib pickup, start time | `feed-race-week` |
+| 6. Race day | R · Sat 11 Sep 2027 | Live stories, start and finish clips | Phone footage |
 | 7. After | R+1 → R+14 days | Results, photo album, thank-yous, "Save the date 2028" | Reuse `feed-save-the-date` with the 2028 date |
 
 ## 5. Content pillars (rotate weekly once live)
@@ -66,7 +66,8 @@ The date is TBC. These phases count back from race day (R) and assume September,
 
 ## 7. Before go-live: TBC checklist
 
-- [ ] Race date and start time → `RACE` block at the bottom of `assets.html`
+- [x] Race date: Saturday 11 September 2027
+- [ ] Start time → `RACE` block at the bottom of `assets.html`
 - [ ] Entry fee and early bird price/quota
 - [ ] Entry URL / short link → regenerate the QR (`assets/qr.svg`)
 - [ ] County championship hosting confirmed?
