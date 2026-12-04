@@ -26,6 +26,10 @@ The race photos below are full-resolution 2026 shots. The logo is still upscaled
 | `assets/qr.svg` | Regenerate when the entry link is final |
 | `assets/route.js` | Course map. Re-trace if the 2027 course changes (points every 25 m, normalised 0–1). |
 
+## Christmas gift proofs
+
+`xmas-feed` (4:5), `xmas-story` (9:16), `xmas-voucher-a5` (printable A5, 300 dpi), `xmas-fb-cover` (1920×1005). They carry a **PROOF · NOT YET OPEN** corner ribbon and say "Gift entries · coming soon". When gift entries go on sale: delete the `.proof` divs (or set `.proof { display:none }`) and change the "coming soon" line to the real call to action.
+
 ## Sizes
 
 | File | Size | Use |

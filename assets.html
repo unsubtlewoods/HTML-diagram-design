@@ -23,6 +23,11 @@
   .qr { background:var(--yellow); padding:14px; }
   .qr img { display:block; width:100%; }
   .lbl { font-size:22px; opacity:.75; }
+  /* Christmas proofs. Delete the next line's "display:block" (or the .proof divs) when entries open. */
+  .proof { display:block; position:absolute; top:110px; right:-130px; width:600px; transform:rotate(40deg); text-transform:uppercase; background:var(--white); color:var(--maroon); text-align:center; font-family:'Space Mono', monospace; font-size:22px; letter-spacing:.12em; padding:10px 0; z-index:5; }
+  .tag { position:absolute; background:var(--yellow); color:var(--maroon); clip-path:polygon(12% 0,100% 0,100% 100%,12% 100%,0 50%); }
+  .tag .hole { position:absolute; left:5.5%; top:50%; width:34px; height:34px; margin:-17px 0 0 -17px; border-radius:50%; background:var(--maroon); }
+  .line { border-bottom:3px solid currentColor; display:inline-block; }
 </style>
 </head>
 <body>
@@ -150,6 +155,73 @@
   <div class="abs center mono" style="top:810px;font-size:44px">11.09.2027</div>
 </section>
 
+<!-- ===== CHRISTMAS GIFT PROOFS (entries not yet open) ===== -->
+<!-- X1. FEED 4:5 – the course hung like a bauble -->
+<section class="art" id="xmas-feed" style="width:1080px;height:1350px;" data-lakes="0.3,0.4 0.8,0.8" data-box="190,500,700" data-nolabels="1" data-stroke="12" data-bauble="1" data-snow="90">
+  <svg class="topo"></svg>
+  <div class="proof">Proof · not yet open</div>
+  <img class="logo" src="assets/lakes10k-logo.png" style="top:60px;width:54%">
+  <div class="abs center" style="top:940px">
+    <div class="head" style="font-size:112px">Give the gift<br>of <span class="y">10K</span></div>
+    <div class="mono" style="font-size:26px;margin-top:30px;opacity:.9">A Lakes 10K entry under the tree</div>
+    <div class="mono y" style="font-size:24px;margin-top:14px">Gift entries · coming soon</div>
+  </div>
+</section>
+
+<!-- X2. STORY 9:16 – gift tag -->
+<section class="art" id="xmas-story" style="width:1080px;height:1920px;" data-lakes="0.25,0.8 0.85,0.3" data-box="170,1380,740" data-snow="140">
+  <svg class="topo"></svg>
+  <div class="proof">Proof · not yet open</div>
+  <img class="logo" src="assets/lakes10k-logo.png" style="top:90px;width:66%">
+  <div class="abs" style="left:167px;top:380px;width:3px;height:376px;background:var(--white);z-index:2"></div>
+  <div class="tag" style="left:120px;top:470px;width:840px;height:520px;transform:rotate(-4deg)">
+    <div class="hole"></div>
+    <div style="position:absolute;left:17%;right:7%;top:60px">
+      <div class="mono" style="font-size:30px">To: <span class="line" style="width:78%"></span></div>
+      <div class="mono" style="font-size:30px;margin-top:34px">From: <span class="line" style="width:72%"></span></div>
+      <div class="head" style="font-size:66px;margin-top:50px">One entry to<br>The Lakes 10K</div>
+      <div class="mono" style="font-size:24px;margin-top:22px"><span data-k="date"></span> · Blessington</div>
+    </div>
+  </div>
+  <div class="abs center head" style="top:1110px;font-size:104px">Give the gift of <span class="y">10K</span></div>
+  <div class="abs center mono y" style="top:1250px;font-size:26px">Gift entries · coming soon</div>
+</section>
+
+<!-- X3. PRINTABLE GIFT VOUCHER, A5 landscape (2x = 2480x1748, 300 dpi) -->
+<section class="art" id="xmas-voucher-a5" style="width:1240px;height:874px;" data-lakes="0.2,0.75 0.6,0.2" data-box="70,560,380" data-nolabels="1" data-snow="60">
+  <svg class="topo"></svg>
+  <div class="proof" style="top:90px;right:-150px">Proof · not yet open</div>
+  <img class="logo" src="assets/lakes10k-logo.png" style="left:60px;transform:none;top:46px;width:440px">
+  <div class="abs" style="left:66px;top:265px">
+    <div class="mono y" style="font-size:24px">Christmas gift voucher</div>
+    <div class="head" style="font-size:72px;margin-top:10px">One entry to The Lakes 10K</div>
+    <div class="mono" style="font-size:26px;margin-top:34px">For: <span class="line" style="width:250px"></span>&nbsp;&nbsp;&nbsp;From: <span class="line" style="width:250px"></span></div>
+  </div>
+  <div class="abs" style="left:500px;top:640px">
+    <div class="mono" style="font-size:24px" data-k="date"></div>
+    <div class="mono" style="font-size:22px;margin-top:12px;opacity:.85" data-k="place"></div>
+    <div class="mono y" style="font-size:22px;margin-top:12px">Redeem at <span data-k="url"></span></div>
+  </div>
+  <div class="abs" style="right:0;top:0;bottom:0;width:250px;background:var(--yellow);color:var(--maroon);border-left:6px dashed var(--maroon);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px">
+    <div class="head" style="font-size:96px">10K</div>
+    <div class="mono" style="font-size:22px;writing-mode:vertical-rl;transform:rotate(180deg)">Admit one runner</div>
+    <div class="mono" style="font-size:20px">No. ______</div>
+  </div>
+</section>
+
+<!-- X4. FACEBOOK COVER 1920x1005 – bauble -->
+<section class="art" id="xmas-fb-cover" style="width:1920px;height:1005px;" data-lakes="0.75,0.6 0.2,0.25" data-box="1180,330,620" data-nolabels="1" data-stroke="12" data-bauble="1" data-snow="140">
+  <svg class="topo"></svg>
+  <img class="logo" src="assets/lakes10k-logo.png" style="left:110px;transform:none;top:110px;width:40%">
+  <div class="abs" style="left:120px;top:500px">
+    <div class="head" style="font-size:110px">Give the gift of <span class="y">10K</span></div>
+    <div class="mono" style="font-size:28px;margin-top:30px;opacity:.9">A Lakes 10K entry under the tree</div>
+    <div class="mono" style="font-size:28px;margin-top:14px;opacity:.9" data-k="date"></div>
+    <div class="mono y" style="font-size:26px;margin-top:16px">Gift entries · coming soon</div>
+  </div>
+  <div class="proof" style="top:auto;bottom:110px;right:-130px;transform:rotate(-40deg)">Proof · not yet open</div>
+</section>
+
 <script src="assets/route.js"></script>
 <script>
   // Race details: update here when confirmed, then run: node render.js
@@ -181,11 +253,14 @@
         svg.append(mk('path', { d: d + 'Z', fill: 'none', stroke: 'var(--contour)', 'stroke-width': 2 }));
       }
     });
+    // Snow for the Christmas proofs: fixed-seed so re-renders match.
+    let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+    for (let i = 0; i < +(art.dataset.snow || 0); i++) svg.append(mk('circle', { cx: rnd() * W, cy: rnd() * H, r: 2 + rnd() * 5, fill: '#fff', opacity: .35 + rnd() * .5 }));
     // Real course (assets/route.js, traced from the 2026 GPX) fitted north-up into data-box="x,y,width".
-    let d = art.dataset.route, idx = null;
+    let d = art.dataset.route, idx = null, P = null;
     if (art.dataset.box) {
       const [bx, by, bw] = art.dataset.box.split(',').map(Number), bh = bw / ROUTE.aspect;
-      const P = ROUTE.pts.map(([u, v]) => [bx + u * bw, by + v * bh]);
+      P = ROUTE.pts.map(([u, v]) => [bx + u * bw, by + v * bh]);
       d = 'M' + P.map(p => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join('L');
       idx = k => P[k === 10 ? P.length - 1 : 40 * k];  // points every 25 m; km 10 = finish
       const cx = P.reduce((t, p) => t + p[0], 0) / P.length, cy = P.reduce((t, p) => t + p[1], 0) / P.length;
@@ -195,6 +270,12 @@
     const sw = +(art.dataset.stroke || 7);  // thicker on profile pictures, which show tiny
     const route = mk('path', { d, fill: 'none', stroke: 'var(--yellow)', 'stroke-width': sw, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
     svg.append(route);
+    if (art.dataset.bauble && P) {  // hang the loop from its highest point: string + cap
+      const top = P.reduce((a, b) => b[1] < a[1] ? b : a);
+      svg.append(mk('line', { x1: top[0], y1: 0, x2: top[0], y2: top[1] - 40, stroke: '#fff', 'stroke-width': 3, opacity: .8 }));
+      svg.append(mk('rect', { x: top[0] - 26, y: top[1] - 44, width: 52, height: 38, rx: 6, fill: 'var(--yellow)' }));
+      svg.append(mk('circle', { cx: top[0], cy: top[1] - 52, r: 10, fill: 'none', stroke: 'var(--yellow)', 'stroke-width': 5 }));
+    }
     const L = route.getTotalLength(), labels = !art.dataset.nolabels;
     for (let km = 0; km <= 10; km++) {
       const end = km === 0 || km === 10;

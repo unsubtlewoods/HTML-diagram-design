@@ -49,7 +49,17 @@
 | 6. Race day | R · Sat 11 Sep 2027 | Live stories, start and finish clips | Phone footage |
 | 7. After | R+1 → R+14 days | Results, photo album, thank-yous, "Save the date 2028" | Reuse `feed-save-the-date` with the 2028 date |
 
-## 5. Content pillars (rotate weekly once live)
+## 4a. Christmas gift campaign (proofs ready, not live)
+
+"Give the gift of 10K": a Lakes 10K entry as a Christmas present. Assets: `xmas-feed`, `xmas-story`, `xmas-fb-cover`, plus a printable A5 `xmas-voucher-a5` the buyer can fill in and put under the tree.
+
+**Before it can go live, decide how a gift is redeemed**, because entries aren't open:
+- the simplest option is a voucher code sold now, redeemable when entries open on 27 March, priced at the early bird rate; or
+- open a small "gift entry" batch early, and have the buyer enter the recipient's name later.
+
+**Timing:** post from early December, with the last push on 18–23 December. Ask buyers to share a photo of the voucher under the tree.
+
+ (rotate weekly once live)
 
 1. **The place:** lake and bridge views, the course map, the Strava segment.
 2. **The people:** 2026 finishers' photos (tag them), first-timer stories, volunteers.
