@@ -13,15 +13,16 @@ node render.js
 
 ## Swap in the original images
 
-The images in `assets/` are upscaled from Canva preview thumbnails, which is draft quality only. Export the originals from Canva and save them over these files, keeping the names:
+The race photos below are full-resolution 2026 shots. The logo is still upscaled from a Canva thumbnail (draft quality); replace it with the original file, keeping the name:
 
 | File | Source |
 |---|---|
 | `assets/lakes10k-logo.png` | The Lakes 10K bridge logo (transparent PNG preferred) |
-| `assets/photo-poster.jpg` | Runners with the balloon (2026 poster) |
-| `assets/photo-road.jpg` | Field on the road past the cottage |
-| `assets/photo-start.jpg` | Start line |
-| `assets/photo-finish.jpg` | Two finishers in teal |
+| `assets/photo-medal-pair.jpg` | 2026 photo (full res): two runners with medal → tag-a-friend |
+| `assets/photo-runner-road.jpg` | 2026 photo (full res): runner on course → tag-a-friend |
+| `assets/photo-finisher-smile.jpg` | 2026 photo (full res): finisher with medal → story-back |
+| `assets/photo-group-thumbs.jpg` | 2026 photo (full res): thumbs-up group → race week |
+| `assets/photo-poster/road/start/finish.jpg` | Old low-res drafts, used only by `proposals.html` |
 | `assets/qr.svg` | Regenerate when the entry link is final |
 | `assets/route.js` | Course map. Re-trace if the 2027 course changes (points every 25 m, normalised 0–1). |
 
