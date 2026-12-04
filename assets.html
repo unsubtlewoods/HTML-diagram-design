@@ -2,139 +2,175 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>The Lakes 10K 2027 – promo assets</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<title>The Lakes 10K 2027 – promo assets (Route style)</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Space+Mono&display=swap" rel="stylesheet">
 <style>
   /* Colours from the Couch 2 5K poster. Change here only. */
-  :root { --maroon:#660000; --yellow:#fcf427; --white:#ffffff; --deep:#3d0000; }
+  :root { --maroon:#660000; --yellow:#fcf427; --white:#fff; --contour:#8a1a1a; }
   * { box-sizing:border-box; margin:0; padding:0; }
-  body { background:#222; font-family:Montserrat, sans-serif; color:var(--white); padding:40px; display:flex; flex-direction:column; gap:40px; align-items:flex-start; }
-  .art { position:relative; overflow:hidden; background:var(--maroon); display:flex; flex-direction:column; align-items:center; text-align:center; }
-  .art > .label { display:none; }
-  .logo { display:block; width:78%; }
-  .photo { width:100%; background-size:cover; background-position:center; }
-  .h { font-weight:700; text-transform:uppercase; line-height:.92; letter-spacing:-.01em; }
+  body { background:#222; color:var(--white); padding:40px; display:flex; flex-wrap:wrap; gap:40px; align-items:flex-start; font-family:'Space Grotesk', sans-serif; }
+  .art { position:relative; overflow:hidden; background:var(--maroon); }
+  .art svg.topo { position:absolute; inset:0; width:100%; height:100%; }
+  .abs { position:absolute; }
+  .center { left:0; right:0; text-align:center; }
   .y { color:var(--yellow); }
-  .rule { height:4px; background:var(--yellow); }
-  .meta { font-weight:500; text-transform:uppercase; letter-spacing:.08em; }
-  .url { font-weight:600; color:var(--yellow); letter-spacing:.06em; text-transform:uppercase; }
-  .qr { background:var(--yellow); padding:3%; }
+  .logo { position:absolute; display:block; left:50%; transform:translateX(-50%); }
+  .head { font-weight:500; line-height:.95; letter-spacing:-.02em; }
+  .mono { font-family:'Space Mono', monospace; letter-spacing:.08em; text-transform:uppercase; }
+  .chip { display:inline-block; border:2px solid var(--yellow); color:var(--yellow); padding:.35em .8em; }
+  .chip.solid { background:var(--yellow); color:var(--maroon); }
+  .circle { position:absolute; border-radius:50%; background-size:cover; background-position:center; border:6px solid var(--yellow); }
+  .qr { background:var(--yellow); padding:14px; }
   .qr img { display:block; width:100%; }
-  .row { display:flex; width:100%; align-items:center; justify-content:space-around; }
-  .row > div + div { border-left:3px solid var(--yellow); }
-  .row > div { flex:1; padding:0 2%; }
-  .shade { position:absolute; inset:0; background:linear-gradient(180deg, rgba(102,0,0,.0) 35%, rgba(61,0,0,.92) 100%); }
-  .tbc { display:inline-block; background:var(--yellow); color:var(--maroon); font-weight:700; padding:.15em .5em; }
-  .notif { background:var(--maroon); border-radius:28px; text-align:left; box-shadow:0 10px 40px rgba(0,0,0,.4); }
-  .notif .top { display:flex; justify-content:space-between; font-weight:600; text-transform:uppercase; letter-spacing:.04em; opacity:.95; }
-  .notif .dot { display:inline-block; width:1.2em; height:1.2em; border-radius:.3em; background:var(--yellow); vertical-align:-.2em; margin-right:.5em; }
+  .lbl { font-size:22px; opacity:.75; }
 </style>
 </head>
 <body>
 
-<!-- 1. A4 POSTER — save the date (print: render at 2x = 2480x3508) -->
-<section class="art" id="poster-a4" style="width:1240px;height:1754px;padding:70px 0 60px;">
-  <img class="logo" src="assets/lakes10k-logo.png" style="width:86%">
-  <div class="h" style="font-size:124px;margin-top:30px;">Back for<br><span class="y">2027</span></div>
-  <div class="photo" style="height:470px;margin-top:50px;background-image:url(assets/photo-poster.jpg)"></div>
-  <div class="row" style="margin-top:60px;height:190px;">
-    <div><div class="meta" style="font-size:40px" data-k="date"></div><div class="meta y" style="font-size:34px;margin-top:14px" data-k="time"></div></div>
-    <div style="flex:0 0 260px"><div class="qr" style="width:200px;margin:auto"><img src="assets/qr.svg"></div></div>
-    <div><div class="meta" style="font-size:40px" data-k="fee"></div><div class="meta y" style="font-size:24px;margin-top:14px;line-height:1.4" data-k="earlybird"></div></div>
+<!-- 1. A4 POSTER (render at 2x = 2480x3508, print-ready at 300 dpi) -->
+<section class="art" id="poster-a4" style="width:1240px;height:1754px;" data-route="M120 1180 C 300 1000, 520 1240, 660 1060 S 980 860, 1120 1000" data-lakes="0.25,0.62 0.8,0.35">
+  <svg class="topo"></svg>
+  <img class="logo" src="assets/lakes10k-logo.png" style="top:100px;width:74%">
+  <div class="abs center" style="top:520px">
+    <div class="mono y" style="font-size:28px">Blessington Lakes · 10.0 km</div>
+    <div class="head" style="font-size:150px;margin-top:20px">Back for <span class="y">2027</span></div>
   </div>
-  <div class="rule" style="width:80%;margin-top:60px"></div>
-  <div class="url" style="font-size:34px;margin-top:28px" data-k="url"></div>
-  <div class="h y" style="font-size:64px;margin-top:22px;" data-k="place"></div>
+  <div class="abs" style="left:100px;right:100px;bottom:100px;display:flex;align-items:flex-end;justify-content:space-between">
+    <div>
+      <div class="mono lbl">Start</div><div style="font-size:40px;font-weight:500;margin-top:8px"><span data-k="date"></span> · <span data-k="time"></span></div>
+      <div class="mono lbl" style="margin-top:26px">Entry</div><div style="font-size:34px;font-weight:500;margin-top:8px"><span data-k="fee"></span> · <span class="y" data-k="earlybird"></span></div>
+      <div class="mono lbl" style="margin-top:26px">Enter</div><div class="y" style="font-size:36px;font-weight:500;margin-top:8px" data-k="url"></div>
+    </div>
+    <div class="qr" style="width:210px"><img src="assets/qr.svg"></div>
+  </div>
 </section>
 
-<!-- 2. INSTAGRAM / FACEBOOK FEED 4:5 — save the date -->
-<section class="art" id="feed-save-the-date" style="width:1080px;height:1350px;padding:60px 0;">
-  <img class="logo" src="assets/lakes10k-logo.png">
-  <div class="h" style="font-size:132px;margin-top:20px">Save<br>the date</div>
-  <div class="photo" style="height:470px;margin-top:40px;background-image:url(assets/photo-road.jpg)"></div>
-  <div style="margin-top:44px"><span class="tbc" style="font-size:56px" data-k="date"></span></div>
-  <div class="meta" style="font-size:32px;margin-top:30px" data-k="place"></div>
+<!-- 2. FEED 4:5 – save the date -->
+<section class="art" id="feed-save-the-date" style="width:1080px;height:1350px;" data-route="M90 860 C 260 700, 420 940, 560 800 S 860 620, 990 760" data-lakes="0.25,0.62 0.8,0.35">
+  <svg class="topo"></svg>
+  <img class="logo" src="assets/lakes10k-logo.png" style="top:70px;width:70%">
+  <div class="abs center head" style="top:400px;font-size:130px">Save the date</div>
+  <div class="abs center" style="bottom:110px">
+    <span class="chip mono" style="font-size:40px" data-k="date"></span>
+    <div class="mono" style="font-size:24px;margin-top:30px;opacity:.85" data-k="place"></div>
+  </div>
 </section>
 
-<!-- 3. STORY 9:16 — notification style, as 2026 -->
-<section class="art" id="story-back" style="width:1080px;height:1920px;background:url(assets/photo-finish.jpg) center 70%/cover;">
-  <div style="position:absolute;inset:0;background:linear-gradient(180deg,var(--maroon) 0%,var(--maroon) 22%,rgba(102,0,0,0) 45%)"></div>
-  <img class="logo" src="assets/lakes10k-logo.png" style="position:absolute;top:90px;width:70%">
-  <div class="notif" style="position:absolute;top:420px;left:70px;right:70px;padding:40px 46px;">
-    <div class="top" style="font-size:30px"><span><span class="dot"></span>The Lakes 10K</span><span style="opacity:.7">now</span></div>
-    <div style="font-size:50px;font-weight:500;margin-top:22px;line-height:1.25">We're back for <b class="y" style="font-weight:700">2027</b>! 🏃 Date announced soon. Turn on notifications so you don't miss early bird entries.</div>
+<!-- 3. STORY 9:16 – we're back -->
+<section class="art" id="story-back" style="width:1080px;height:1920px;" data-route="M540 1800 C 300 1640, 820 1480, 560 1300 S 300 1020, 560 900" data-lakes="0.25,0.62 0.8,0.35">
+  <svg class="topo"></svg>
+  <img class="logo" src="assets/lakes10k-logo.png" style="top:110px;width:74%">
+  <div class="circle" style="width:300px;height:300px;right:70px;top:1020px;background-image:url(assets/photo-finish.jpg)"></div>
+  <div class="abs" style="left:80px;top:470px">
+    <div class="head" style="font-size:140px">We're<br><span class="y">back.</span></div>
+    <div class="mono" style="font-size:28px;margin-top:30px;opacity:.85">2027 date · coming soon</div>
   </div>
 </section>
 
 <!-- 4. FACEBOOK EVENT COVER 1920x1005 -->
-<section class="art" id="fb-event-cover" style="width:1920px;height:1005px;flex-direction:row;">
-  <div style="flex:0 0 46%;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:60px">
-    <img class="logo" src="assets/lakes10k-logo.png" style="width:100%">
-    <div class="rule" style="width:70%;margin:46px 0 36px"></div>
-    <div class="meta" style="font-size:46px" data-k="date"></div>
-    <div class="meta y" style="font-size:34px;margin-top:16px" data-k="place"></div>
+<section class="art" id="fb-event-cover" style="width:1920px;height:1005px;" data-route="M960 760 C 1160 560, 1300 860, 1460 660 S 1720 420, 1840 560" data-lakes="0.72,0.55 0.15,0.3">
+  <svg class="topo"></svg>
+  <img class="logo" src="assets/lakes10k-logo.png" style="left:90px;transform:none;top:150px;width:46%">
+  <div class="abs" style="left:110px;bottom:150px">
+    <span class="chip mono" style="font-size:40px" data-k="date"></span>
+    <div class="mono" style="font-size:26px;margin-top:26px;opacity:.85" data-k="place"></div>
   </div>
-  <div class="photo" style="flex:1;height:100%;background-image:url(assets/photo-start.jpg)"></div>
+  <div class="abs mono y" style="right:90px;top:90px;font-size:26px">10.0 km</div>
 </section>
 
-<!-- 5. FEED 1:1 — entries open / early bird -->
-<section class="art" id="feed-early-bird" style="width:1080px;height:1080px;justify-content:center;background:url(assets/photo-start.jpg) center/cover;">
-  <div style="position:absolute;inset:0;background:rgba(102,0,0,.82)"></div>
-  <div style="position:relative;display:flex;flex-direction:column;align-items:center">
-    <img class="logo" src="assets/lakes10k-logo.png" style="width:70%">
-    <div class="h" style="font-size:120px;margin-top:30px">Entries<br><span class="y">open</span></div>
-    <div class="meta" style="font-size:40px;margin-top:36px">Early bird · first 50 entries</div>
-    <div class="url" style="font-size:34px;margin-top:40px" data-k="url"></div>
+<!-- 5. FEED 1:1 – entries open / early bird -->
+<section class="art" id="feed-early-bird" style="width:1080px;height:1080px;" data-route="M90 900 C 260 780, 420 960, 560 860 S 860 720, 990 820" data-lakes="0.3,0.7 0.85,0.3">
+  <svg class="topo"></svg>
+  <img class="logo" src="assets/lakes10k-logo.png" style="top:60px;width:62%">
+  <div class="abs center" style="top:350px">
+    <div class="head" style="font-size:130px">Entries <span class="y">open</span></div>
+    <div style="margin-top:36px"><span class="chip solid mono" style="font-size:34px">Early bird · first 50</span></div>
+    <div class="mono y" style="font-size:28px;margin-top:30px" data-k="url"></div>
   </div>
 </section>
 
-<!-- 6. STORY 9:16 — countdown -->
-<section class="art" id="story-countdown" style="width:1080px;height:1920px;justify-content:space-between;padding:110px 0 120px;">
-  <img class="logo" src="assets/lakes10k-logo.png" style="width:80%">
-  <div>
-    <div class="h y" style="font-size:520px;line-height:.85" data-k="countdown"></div>
-    <div class="h" style="font-size:120px">Weeks<br>to go</div>
+<!-- 6. STORY 9:16 – countdown -->
+<section class="art" id="story-countdown" style="width:1080px;height:1920px;" data-route="M120 1640 C 320 1460, 520 1720, 680 1520 S 900 1320, 980 1440" data-lakes="0.7,0.3 0.2,0.8">
+  <svg class="topo"></svg>
+  <img class="logo" src="assets/lakes10k-logo.png" style="top:110px;width:74%">
+  <div class="abs center" style="top:430px">
+    <div class="head y" style="font-size:560px;line-height:.85" data-k="countdown"></div>
+    <div class="head" style="font-size:120px;margin-top:10px">weeks to go</div>
+    <div class="mono" style="font-size:28px;margin-top:30px;opacity:.85" data-k="date"></div>
   </div>
-  <div class="photo" style="height:520px;background-image:url(assets/photo-road.jpg)"></div>
-  <div class="url" style="font-size:36px" data-k="url"></div>
+  <div class="abs center mono y" style="bottom:90px;font-size:28px" data-k="url"></div>
 </section>
 
-<!-- 7. FEED 4:5 — race week (2026 had this; same layout, new colours) -->
-<section class="art" id="feed-race-week" style="width:1080px;height:1350px;padding:60px 0;">
-  <img class="logo" src="assets/lakes10k-logo.png">
-  <div class="photo" style="position:relative;height:820px;margin-top:40px;background-image:url(assets/photo-start.jpg)">
-    <div class="shade"></div>
-    <div class="h" style="position:absolute;bottom:40px;width:100%;font-size:190px">Race <span class="y">week</span></div>
+<!-- 7. FEED 4:5 – race week -->
+<section class="art" id="feed-race-week" style="width:1080px;height:1350px;" data-route="M90 1060 C 260 900, 420 1140, 560 1000 S 860 820, 990 960" data-lakes="0.3,0.7 0.8,0.3">
+  <svg class="topo"></svg>
+  <img class="logo" src="assets/lakes10k-logo.png" style="top:70px;width:70%">
+  <div class="circle" style="width:340px;height:340px;right:80px;top:400px;background-image:url(assets/photo-start.jpg)"></div>
+  <div class="abs" style="left:90px;top:420px">
+    <div class="head" style="font-size:140px">Race<br><span class="y">week.</span></div>
+    <div class="mono" style="font-size:26px;margin-top:30px;opacity:.85"><span data-k="date"></span> · <span data-k="time"></span></div>
   </div>
-  <div class="meta" style="font-size:36px;margin-top:50px"><span data-k="date"></span> · <span class="y" data-k="time"></span></div>
+  <div class="abs center mono" style="bottom:70px;font-size:24px;opacity:.85">Parking · bib pickup · start: see event page</div>
 </section>
 
-<!-- 8. FEED 1:1 — engagement: tag a running buddy -->
-<section class="art" id="feed-tag-a-friend" style="width:1080px;height:1080px;">
-  <div class="photo" style="height:560px;background-image:url(assets/photo-poster.jpg)"></div>
-  <div class="h" style="font-size:110px;margin-top:50px">Tag your<br><span class="y">running buddy</span></div>
-  <div class="meta" style="font-size:34px;margin-top:36px">10K together at The Lakes 2027</div>
+<!-- 8. FEED 1:1 – tag your running buddy (two runners joined by the route) -->
+<section class="art" id="feed-tag-a-friend" style="width:1080px;height:1080px;" data-route="M250 760 C 420 620, 640 900, 830 760" data-lakes="0.5,0.75 0.85,0.2" data-nolabels="1">
+  <svg class="topo"></svg>
+  <img class="logo" src="assets/lakes10k-logo.png" style="top:60px;width:56%">
+  <div class="abs center head" style="top:330px;font-size:104px">Tag your<br><span class="y">running buddy</span></div>
+  <div class="circle" style="width:260px;height:260px;left:120px;top:630px;background-image:url(assets/photo-poster.jpg)"></div>
+  <div class="circle" style="width:260px;height:260px;right:120px;top:630px;background-image:url(assets/photo-finish.jpg)"></div>
+  <div class="abs center mono" style="bottom:60px;font-size:24px;opacity:.85">10 km together · The Lakes 2027</div>
 </section>
 
-<!-- 9. PROFILE / EVENT AVATAR 1:1 — logo only -->
-<section class="art" id="avatar" style="width:1080px;height:1080px;justify-content:center;">
-  <img class="logo" src="assets/lakes10k-logo.png" style="width:90%">
-  <div class="h y" style="font-size:150px;margin-top:40px">2027</div>
+<!-- 9. PROFILE / EVENT AVATAR 1:1 -->
+<section class="art" id="avatar" style="width:1080px;height:1080px;" data-lakes="0.5,0.5">
+  <svg class="topo"></svg>
+  <img class="logo" src="assets/lakes10k-logo.png" style="top:300px;width:88%">
+  <div class="abs center mono y" style="top:720px;font-size:80px">2027</div>
 </section>
 
 <script>
-  // Race details: update here when confirmed, then re-run render.mjs.
+  // Race details: update here when confirmed, then run: node render.js
   const RACE = {
     date: 'Date TBC 2027',
-    time: 'Start time TBC',
+    time: 'Time TBC',
     fee: 'Entries €TBC',
-    earlybird: 'Early bird pricing<br>for first 50 entries',
+    earlybird: 'early bird for first 50',
     place: 'Blessington, Co. Wicklow',
     url: 'lakeshorestriders.ie',
     countdown: '8',
   };
-  for (const el of document.querySelectorAll('[data-k]')) el.innerHTML = RACE[el.dataset.k];
+  for (const el of document.querySelectorAll('[data-k]')) el.textContent = RACE[el.dataset.k];
+
+  // Contour lines around each "lake" centre, then the yellow route with km markers 0–10.
+  const NS = 'http://www.w3.org/2000/svg';
+  const mk = (tag, attrs) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; };
+  for (const art of document.querySelectorAll('.art')) {
+    const svg = art.querySelector('svg.topo'), W = art.offsetWidth, H = art.offsetHeight, S = Math.min(W, H);
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    art.dataset.lakes.split(' ').forEach((xy, n) => {
+      const [fx, fy] = xy.split(',').map(Number), cx = fx * W, cy = fy * H, seed = 1.3 + n * .8;
+      for (let k = 1; k <= 16; k++) {
+        let d = '';
+        for (let i = 0; i <= 120; i++) {
+          const t = i / 120 * Math.PI * 2, r = k * S * .032 * (1 + .14*Math.sin(3*t + seed + k*.15) + .08*Math.sin(5*t - seed));
+          d += (i ? 'L' : 'M') + (cx + r*Math.cos(t)).toFixed(1) + ' ' + (cy + r*.8*Math.sin(t)).toFixed(1);
+        }
+        svg.append(mk('path', { d: d + 'Z', fill: 'none', stroke: 'var(--contour)', 'stroke-width': 2 }));
+      }
+    });
+    if (!art.dataset.route) continue;
+    const route = mk('path', { d: art.dataset.route, fill: 'none', stroke: 'var(--yellow)', 'stroke-width': 7, 'stroke-linecap': 'round' });
+    svg.append(route);
+    const L = route.getTotalLength(), labels = !art.dataset.nolabels;
+    for (let km = 0; km <= 10; km++) {
+      const p = route.getPointAtLength(L * km / 10), end = km === 0 || km === 10;
+      if (!labels && !end) continue;
+      svg.append(mk('circle', { cx: p.x, cy: p.y, r: end ? 20 : 11, fill: end ? 'var(--yellow)' : 'var(--maroon)', stroke: 'var(--yellow)', 'stroke-width': 5 }));
+      if (labels && !end) { const t = mk('text', { x: p.x, y: p.y - 26, fill: 'var(--yellow)', 'font-size': 24, 'text-anchor': 'middle', 'font-family': 'Space Mono' }); t.textContent = km; svg.append(t); }
+    }
+  }
 </script>
 </body>
 </html>
