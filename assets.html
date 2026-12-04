@@ -123,11 +123,31 @@
   <div class="abs center mono" style="bottom:60px;font-size:24px;opacity:.85">10 km together · The Lakes 2027</div>
 </section>
 
-<!-- 9. PROFILE / EVENT AVATAR 1:1 -->
-<section class="art" id="avatar" style="width:1080px;height:1080px;" data-lakes="0.5,0.5">
+<!-- 9–12. PROFILE PICTURES 1:1. Platforms crop to a circle: keep content inside the centre circle. -->
+<section class="art" id="pfp-logo" style="width:1080px;height:1080px;" data-lakes="0.5,0.5">
   <svg class="topo"></svg>
-  <img class="logo" src="assets/lakes10k-logo.png" style="top:300px;width:88%">
-  <div class="abs center mono y" style="top:720px;font-size:80px">2027</div>
+  <img class="logo" src="assets/lakes10k-logo.png" style="top:330px;width:84%">
+  <div class="abs center mono y" style="top:690px;font-size:64px">11.09.2027</div>
+</section>
+
+<section class="art" id="pfp-route" style="width:1080px;height:1080px;" data-lakes="0.5,0.55" data-box="170,360,740" data-nolabels="1" data-stroke="18">
+  <svg class="topo"></svg>
+  <div class="abs center mono y" style="top:200px;font-size:64px">The Lakes 10K</div>
+  <div class="abs center mono" style="top:810px;font-size:44px;opacity:.9">11.09.2027</div>
+</section>
+
+<section class="art" id="pfp-date" style="width:1080px;height:1080px;" data-lakes="0.5,0.5">
+  <svg class="topo"></svg>
+  <img class="logo" src="assets/lakes10k-logo.png" style="top:210px;width:70%">
+  <div class="abs center head y" style="top:500px;font-size:190px">11.09.27</div>
+  <div class="abs center mono" style="top:740px;font-size:44px;opacity:.9">Blessington</div>
+</section>
+
+<!-- Inverted: swapping the colour variables turns maroon into the background colour and the route maroon. -->
+<section class="art" id="pfp-route-yellow" style="width:1080px;height:1080px;--maroon:#fcf427;--yellow:#660000;--contour:#e6da1c;color:#660000" data-lakes="0.5,0.55" data-box="170,360,740" data-nolabels="1" data-stroke="18">
+  <svg class="topo"></svg>
+  <div class="abs center mono y" style="top:200px;font-size:64px">The Lakes 10K</div>
+  <div class="abs center mono" style="top:810px;font-size:44px">11.09.2027</div>
 </section>
 
 <script src="assets/route.js"></script>
@@ -172,14 +192,15 @@
       art.out = p => { const dx = p.x - cx, dy = p.y - cy, n = Math.hypot(dx, dy) || 1; return { x: p.x + dx / n * 34, y: p.y + dy / n * 34 + 8 }; };  // label pushed away from loop centre
     }
     if (!d) continue;
-    const route = mk('path', { d, fill: 'none', stroke: 'var(--yellow)', 'stroke-width': 7, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
+    const sw = +(art.dataset.stroke || 7);  // thicker on profile pictures, which show tiny
+    const route = mk('path', { d, fill: 'none', stroke: 'var(--yellow)', 'stroke-width': sw, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' });
     svg.append(route);
     const L = route.getTotalLength(), labels = !art.dataset.nolabels;
     for (let km = 0; km <= 10; km++) {
       const end = km === 0 || km === 10;
       if (!labels && !end) continue;
       let p = idx ? idx(km) : route.getPointAtLength(L * km / 10); if (idx) p = { x: p[0], y: p[1] };
-      svg.append(mk('circle', { cx: p.x, cy: p.y, r: end ? 20 : 11, fill: end ? 'var(--yellow)' : 'var(--maroon)', stroke: 'var(--yellow)', 'stroke-width': 5 }));
+      svg.append(mk('circle', { cx: p.x, cy: p.y, r: end ? Math.max(20, sw * 1.4) : 11, fill: end ? 'var(--yellow)' : 'var(--maroon)', stroke: 'var(--yellow)', 'stroke-width': 5 }));
       if (labels && end && idx) { const t = mk('text', { x: p.x + (km ? 30 : -30), y: p.y + (km ? 44 : 8), fill: 'var(--yellow)', 'font-size': 22, 'text-anchor': km ? 'start' : 'end', 'font-family': 'Space Mono' }); t.textContent = km ? 'FINISH' : 'START'; svg.append(t); }
       if (labels && !end) { const q = art.out ? art.out(p) : { x: p.x, y: p.y - 26 }; const t = mk('text', { x: q.x, y: q.y, fill: 'var(--yellow)', 'font-size': 24, 'text-anchor': 'middle', 'font-family': 'Space Mono' }); t.textContent = km; svg.append(t); }
     }
