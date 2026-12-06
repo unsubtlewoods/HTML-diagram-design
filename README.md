@@ -23,6 +23,15 @@ The race photos below are full-resolution 2026 shots. The logo is still upscaled
 | `assets/photo-runner-road.jpg` | 2026 photo (full res): runner on course → feed-back, tag-a-friend |
 | `assets/photo-finisher-smile.jpg` | 2026 photo (full res): finisher with medal → story-back |
 | `assets/photo-group-thumbs.jpg` | 2026 photo (full res): thumbs-up group → race week |
+| `assets/photo-field-mountains.jpg` | 2026 (2000 px), not used yet: the field heading towards the Wicklow hills. Suggested use: FB event cover, save-the-date |
+| `assets/photo-start-line.jpg` | 2026 (2000 px), not used yet: front of the start line by the START banner. Suggested use: entries open, race week |
+| `assets/photo-start-wide.jpg` | 2026 (2000 px), not used yet: wide shot of the start along the tree-lined road. Suggested use: story backgrounds |
+| `assets/photo-lead-pack.jpg` | 2026 (2000 px), not used yet: the lead pack just after the start. Suggested use: championship post, countdown |
+| `assets/photo-runner-smile.jpg` | 2026 (2000 px), not used yet: smiling runner. Her T-shirt is from another race (Roundwood). Suggested use: tag-a-friend, people posts |
+| `assets/photo-runner-headband.jpg` | 2026 (2000 px), not used yet: laughing runner in a headband. Suggested use: first-timer and community posts |
+| `assets/photo-runner-veteran.jpg` | 2026 (2000 px), not used yet: veteran runner, focused. Suggested use: "every age" post, masters categories |
+| `assets/photo-runner-bend.jpg` | 2026 (2000 px), not used yet: runner on a bend with others behind. Suggested use: course and training posts |
+| `assets/photo-marshal-thumbs.jpg` | 2026 (2000 px), not used yet: marshal giving a thumbs-up. Suggested use: volunteer call-out, thank-yous |
 | `assets/photo-poster/road/start/finish.jpg` | Old low-res drafts, used only by `proposals.html` |
 | `assets/qr.svg` | Regenerate when the entry link is final |
 | `assets/route.js` | Course map. Re-trace if the 2027 course changes (points every 25 m, normalised 0–1). |
