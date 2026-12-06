@@ -20,7 +20,7 @@ The race photos below are full-resolution 2026 shots. The logo is still upscaled
 |---|---|
 | `assets/lakes10k-logo.png` | The Lakes 10K bridge logo (transparent PNG preferred) |
 | `assets/photo-medal-pair.jpg` | 2026 photo (full res): two runners with medal → tag-a-friend |
-| `assets/photo-runner-road.jpg` | 2026 photo (full res): runner on course → tag-a-friend |
+| `assets/photo-runner-road.jpg` | 2026 photo (full res): runner on course → feed-back, tag-a-friend |
 | `assets/photo-finisher-smile.jpg` | 2026 photo (full res): finisher with medal → story-back |
 | `assets/photo-group-thumbs.jpg` | 2026 photo (full res): thumbs-up group → race week |
 | `assets/photo-poster/road/start/finish.jpg` | Old low-res drafts, used only by `proposals.html` |
