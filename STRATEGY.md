@@ -40,8 +40,8 @@
 
 | Phase | When | Message | Assets in this pack |
 |---|---|---|---|
-| 0. Teaser | **Now**, alongside the date announcement | "Back for 2027" | `poster-a4`, `story-back`, `avatar` |
-| 1. Date announce | **Now** (date confirmed) | "Save the date" | `feed-save-the-date`, `fb-event-cover` |
+| 0. Teaser | **Now** (Dec 2026) | "We're back in 2027", no date or details yet | `poster-a4`, `story-back`, `avatar` |
+| 1. Date announce | A week or two after the teaser | "Save the date" | `feed-save-the-date`, `fb-event-cover` |
 | 2. Entries open | R−24 wks · Sat 27 Mar 2027 | "Entries open, early bird for the first 50" | `feed-early-bird`, email blast, poster reprint with QR |
 | 3. Build | R−20 → R−9 wks · 24 Apr → 10 Jul | Course, training, faces from 2026 | `feed-tag-a-friend`, photo posts, a 10-week 10K plan for C25K grads |
 | 4. Countdown | R−8 → R−1 wks · 17 Jul → 4 Sep | "X weeks to go", price rise and sell-out warnings | `story-countdown` (change `countdown` in assets.html), championship reminder |
