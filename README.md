@@ -1,7 +1,7 @@
 # The Lakes 10K 2027: promo pack
 
 - `out/`: rendered PNGs (2x). The A4 poster is 2480×3508, which is print-ready at 300 dpi.
-- `assets.html`: every design, in the chosen **Route** style (topographic lake contours, the real course traced from the 2026 Strava GPX (`assets/route.js`) with km markers 1–9, start and finish, Space Grotesk / Space Mono). Colours are in `:root`; race details are in the `RACE` block at the bottom.
+- `assets.html`: every design, in the chosen **Route** style (topographic lake contours, the real course traced from the 2026 Strava GPX (`assets/route.js`) with km markers 1–9, start and finish, Space Grotesk / Space Mono). Wide photos sit under a maroon gradient (`.bleed`) so the route still reads on top; single-person photos go in yellow-ringed circles with the face centred. Colours are in `:root`; race details are in the `RACE` block at the bottom.
 - `STRATEGY.md`: the promotion plan and timeline.
 - `POSTS.md`: ready-to-paste captions and hashtags (teaser post so far).
 - `proposals.html` / `proposals/`: the three styles that were offered (A Lakeside, B Bold, C Route). Kept for reference.
@@ -23,15 +23,15 @@ The race photos below are full-resolution 2026 shots. The logo is still upscaled
 | `assets/photo-runner-road.jpg` | 2026 photo (full res): runner on course → feed-back, tag-a-friend |
 | `assets/photo-finisher-smile.jpg` | 2026 photo (full res): finisher with medal → story-back |
 | `assets/photo-group-thumbs.jpg` | 2026 photo (full res): thumbs-up group → race week |
-| `assets/photo-field-mountains.jpg` | 2026 (2000 px), not used yet: the field heading towards the Wicklow hills. Suggested use: FB event cover, save-the-date |
-| `assets/photo-start-line.jpg` | 2026 (2000 px), not used yet: front of the start line by the START banner. Suggested use: entries open, race week |
-| `assets/photo-start-wide.jpg` | 2026 (2000 px), not used yet: wide shot of the start along the tree-lined road. Suggested use: story backgrounds |
-| `assets/photo-lead-pack.jpg` | 2026 (2000 px), not used yet: the lead pack just after the start. Suggested use: championship post, countdown |
-| `assets/photo-runner-smile.jpg` | 2026 (2000 px), not used yet: smiling runner. Her T-shirt is from another race (Roundwood). Suggested use: tag-a-friend, people posts |
-| `assets/photo-runner-headband.jpg` | 2026 (2000 px), not used yet: laughing runner in a headband. Suggested use: first-timer and community posts |
-| `assets/photo-runner-veteran.jpg` | 2026 (2000 px), not used yet: veteran runner, focused. Suggested use: "every age" post, masters categories |
-| `assets/photo-runner-bend.jpg` | 2026 (2000 px), not used yet: runner on a bend with others behind. Suggested use: course and training posts |
-| `assets/photo-marshal-thumbs.jpg` | 2026 (2000 px), not used yet: marshal giving a thumbs-up. Suggested use: volunteer call-out, thank-yous |
+| `assets/photo-field-mountains.jpg` | 2026 (2000 px): the field heading towards the Wicklow hills → fb-event-cover, feed-save-the-date |
+| `assets/photo-start-line.jpg` | 2026 (2000 px): front of the start line by the START banner → feed-early-bird |
+| `assets/photo-start-wide.jpg` | 2026 (2000 px): wide shot of the start along the tree-lined road → story-back background |
+| `assets/photo-lead-pack.jpg` | 2026 (2000 px): the lead pack just after the start → story-countdown (also suits a championship post) |
+| `assets/photo-runner-smile.jpg` | 2026 (2000 px): smiling runner → feed-tag-a-friend, cropped to her face because her T-shirt is from another race (Roundwood) |
+| `assets/photo-runner-headband.jpg` | 2026 (2000 px): laughing runner in a headband → feed-every-age |
+| `assets/photo-runner-veteran.jpg` | 2026 (2000 px): veteran runner, focused → feed-every-age |
+| `assets/photo-runner-bend.jpg` | 2026 (2000 px): runner on a bend with others behind → feed-course |
+| `assets/photo-marshal-thumbs.jpg` | 2026 (2000 px): marshal giving a thumbs-up → feed-volunteers |
 | `assets/photo-poster/road/start/finish.jpg` | Old low-res drafts, used only by `proposals.html` |
 | `assets/qr.svg` | Regenerate when the entry link is final |
 | `assets/route.js` | Course map. Re-trace if the 2027 course changes (points every 25 m, normalised 0–1). |
@@ -45,7 +45,7 @@ The race photos below are full-resolution 2026 shots. The logo is still upscaled
 | File | Size | Use |
 |---|---|---|
 | poster-a4 | A4 | Print, noticeboards |
-| feed-back, feed-save-the-date, feed-race-week | 1080×1350 | Instagram/Facebook feed |
+| feed-back, feed-save-the-date, feed-race-week, feed-every-age, feed-course, feed-volunteers | 1080×1350 | Instagram/Facebook feed |
 | feed-early-bird, feed-tag-a-friend | 1080×1080 | Feed |
 | pfp-logo, pfp-route, pfp-date, pfp-route-yellow | 1080×1080, content inside the centre circle | Profile pictures (Instagram, Facebook, Strava, X crop to a circle). `pfp-preview.png` shows them cropped, at full and ~110px size. |
 | story-back, story-countdown | 1080×1920 | Stories / Reels cover |
