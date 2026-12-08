@@ -107,7 +107,7 @@ Who's in? Tag your running buddy 👇
 ### Instagram caption
 
 ```
-Save the date… and your running buddy. 👯‍♀️
+Save the date. Tag your running buddy. 👯‍♀️
 
 The Lakes 10K is back on Saturday 11 September 2027 in Blessington, Co. Wicklow.
 
@@ -121,7 +121,7 @@ When entries open, we're running a competition to win your entry, so keep notifi
 ### Facebook post
 
 ```
-Save the date… and your running buddy! 📅
+Save the date. Tag your running buddy! 📅
 
 The Lakes 10K is on Saturday 11 September 2027 in Blessington, Co. Wicklow.
 
