@@ -20,6 +20,8 @@
   .chip { display:inline-block; border:2px solid var(--yellow); color:var(--yellow); padding:.35em .8em; }
   .chip.solid { background:var(--yellow); color:var(--maroon); }
   .circle { position:absolute; border-radius:50%; background-size:cover; background-position:center; border:6px solid var(--yellow); }
+  /* Photo bleed: a 2026 photo under a maroon gradient so it fades into the background. Sits before svg.topo so the route draws on top. */
+  .bleed { position:absolute; background-size:cover; background-repeat:no-repeat; }
   .qr { background:var(--yellow); padding:14px; }
   .qr img { display:block; width:100%; }
   .lbl { font-size:22px; opacity:.75; }
@@ -52,6 +54,7 @@
 
 <!-- 2. FEED 4:5 – save the date -->
 <section class="art" id="feed-save-the-date" style="width:1080px;height:1350px;" data-box="180,590,720" data-lakes="0.25,0.62 0.8,0.35">
+  <div class="bleed" style="left:0;right:0;top:520px;bottom:0;background-image:linear-gradient(rgba(102,0,0,1) 0%,rgba(102,0,0,.55) 30%,rgba(102,0,0,.35) 55%,rgba(102,0,0,.95) 85%),url(assets/photo-field-mountains.jpg);background-position:center,50% 40%"></div>
   <svg class="topo"></svg>
   <img class="logo" src="assets/lakes10k-logo.png" style="top:70px;width:70%">
   <div class="abs center head" style="top:400px;font-size:130px">Save the date</div>
@@ -61,6 +64,7 @@
   </div>
 </section>
 <section class="art" id="story-save-the-date" style="width:1080px;height:1920px;" data-box="110,820,860" data-lakes="0.25,0.62 0.8,0.35">
+  <div class="bleed" style="left:0;right:0;top:760px;bottom:0;background-image:linear-gradient(rgba(102,0,0,1) 0%,rgba(102,0,0,.55) 25%,rgba(102,0,0,.35) 50%,rgba(102,0,0,.95) 85%),url(assets/photo-field-mountains.jpg);background-position:center,50% 40%;background-size:cover"></div>
   <svg class="topo"></svg>
   <img class="logo" src="assets/lakes10k-logo.png" style="top:110px;width:74%">
   <div class="abs" style="left:80px;top:470px">
@@ -74,6 +78,7 @@
 
 <!-- 3. STORY 9:16 – we're back -->
 <section class="art" id="story-back" style="width:1080px;height:1920px;" data-box="90,950,900" data-lakes="0.25,0.62 0.8,0.35">
+  <div class="bleed" style="inset:0;background-image:linear-gradient(rgba(102,0,0,.92) 0%,rgba(102,0,0,.7) 40%,rgba(102,0,0,.6) 70%,rgba(102,0,0,.92) 100%),url(assets/photo-start-wide.jpg);background-position:center,58% 50%"></div>
   <svg class="topo"></svg>
   <img class="logo" src="assets/lakes10k-logo.png" style="top:110px;width:74%">
   <div class="circle" style="width:390px;height:390px;left:345px;top:1490px;background-image:url(assets/photo-finisher-smile.jpg);background-size:997px 664px;background-position:-252px -80px"></div>
@@ -97,6 +102,7 @@
 
 <!-- 4. FACEBOOK EVENT COVER 1920x1005 -->
 <section class="art" id="fb-event-cover" style="width:1920px;height:1005px;" data-box="1040,230,800" data-lakes="0.72,0.55 0.15,0.3">
+  <div class="bleed" style="left:860px;right:0;top:0;bottom:0;background-image:linear-gradient(to right,rgba(102,0,0,1) 0%,rgba(102,0,0,.6) 25%,rgba(102,0,0,.45) 100%),url(assets/photo-field-mountains.jpg);background-position:center,50% 45%"></div>
   <svg class="topo"></svg>
   <img class="logo" src="assets/lakes10k-logo.png" style="left:90px;transform:none;top:150px;width:46%">
   <div class="abs" style="left:110px;bottom:150px">
@@ -108,6 +114,7 @@
 
 <!-- 5. FEED 1:1 – entries open / early bird -->
 <section class="art" id="feed-early-bird" style="width:1080px;height:1080px;" data-box="250,690,580" data-lakes="0.3,0.7 0.85,0.3">
+  <div class="bleed" style="left:0;right:0;top:600px;bottom:0;background-image:linear-gradient(rgba(102,0,0,1) 0%,rgba(102,0,0,.55) 35%,rgba(102,0,0,.5) 100%),url(assets/photo-start-line.jpg);background-position:center,50% 45%"></div>
   <svg class="topo"></svg>
   <img class="logo" src="assets/lakes10k-logo.png" style="top:60px;width:62%">
   <div class="abs center" style="top:350px">
@@ -119,6 +126,7 @@
 
 <!-- 6. STORY 9:16 – countdown -->
 <section class="art" id="story-countdown" style="width:1080px;height:1920px;" data-box="110,1180,860" data-lakes="0.7,0.3 0.2,0.8">
+  <div class="bleed" style="left:0;right:0;top:1060px;bottom:0;background-image:linear-gradient(rgba(102,0,0,1) 0%,rgba(102,0,0,.55) 30%,rgba(102,0,0,.5) 75%,rgba(102,0,0,.9) 100%),url(assets/photo-lead-pack.jpg);background-position:center,45% 40%"></div>
   <svg class="topo"></svg>
   <img class="logo" src="assets/lakes10k-logo.png" style="top:110px;width:74%">
   <div class="abs center" style="top:430px">
@@ -147,8 +155,42 @@
   <img class="logo" src="assets/lakes10k-logo.png" style="top:60px;width:56%">
   <div class="abs center head" style="top:330px;font-size:104px">Tag your<br><span class="y">running buddy</span></div>
   <div class="circle" style="width:260px;height:260px;left:120px;top:630px;background-image:url(assets/photo-medal-pair.jpg);background-position:55% 45%"></div>
-  <div class="circle" style="width:260px;height:260px;right:120px;top:630px;background-image:url(assets/photo-runner-road.jpg);background-size:992px 661px;background-position:-312px -64px"></div>
+  <div class="circle" style="width:260px;height:260px;right:120px;top:630px;background-image:url(assets/photo-runner-smile.jpg);background-size:694px 463px;background-position:-236px -75px"></div>
   <div class="abs center mono" style="bottom:60px;font-size:24px;opacity:.85">10 km together · The Lakes 2027</div>
+</section>
+
+<!-- 8b. FEED 4:5 – every age, every pace (two runners joined by the route) -->
+<section class="art" id="feed-every-age" style="width:1080px;height:1350px;" data-route="M300 910 C 450 780, 630 1040, 780 910" data-lakes="0.5,0.75 0.85,0.2" data-nolabels="1">
+  <svg class="topo"></svg>
+  <img class="logo" src="assets/lakes10k-logo.png" style="top:60px;width:62%">
+  <div class="abs center head" style="top:400px;font-size:124px">Every age.<br><span class="y">Every pace.</span></div>
+  <div class="circle" style="width:300px;height:300px;left:150px;top:760px;background-image:url(assets/photo-runner-veteran.jpg);background-size:950px 634px;background-position:-373px -11px"></div>
+  <div class="circle" style="width:300px;height:300px;right:150px;top:760px;background-image:url(assets/photo-runner-headband.jpg);background-size:835px 557px;background-position:-294px -23px"></div>
+  <div class="abs center mono" style="bottom:70px;font-size:24px;opacity:.85">10 km · first-timers to veterans · all welcome</div>
+</section>
+
+<!-- 8c. FEED 4:5 – know the course -->
+<section class="art" id="feed-course" style="width:1080px;height:1350px;" data-box="180,810,720" data-lakes="0.3,0.7 0.8,0.3">
+  <svg class="topo"></svg>
+  <img class="logo" src="assets/lakes10k-logo.png" style="top:70px;width:70%">
+  <div class="circle" style="width:300px;height:300px;right:70px;top:400px;background-image:url(assets/photo-runner-bend.jpg);background-size:749px 499px;background-position:-245px -48px"></div>
+  <div class="abs" style="left:90px;top:420px">
+    <div class="head" style="font-size:124px">Know the<br><span class="y">course.</span></div>
+    <div class="mono" style="font-size:26px;margin-top:30px;opacity:.85">10.0 km · Blessington Lakes</div>
+  </div>
+  <div class="abs center mono" style="bottom:70px;font-size:24px;opacity:.85">Traced from the 2026 race GPS</div>
+</section>
+
+<!-- 8d. FEED 4:5 – volunteer call-out -->
+<section class="art" id="feed-volunteers" style="width:1080px;height:1350px;" data-box="180,810,720" data-lakes="0.3,0.7 0.8,0.3" data-nolabels="1">
+  <svg class="topo"></svg>
+  <img class="logo" src="assets/lakes10k-logo.png" style="top:70px;width:70%">
+  <div class="circle" style="width:300px;height:300px;right:70px;top:400px;background-image:url(assets/photo-marshal-thumbs.jpg);background-size:1094px 730px;background-position:-606px -27px"></div>
+  <div class="abs" style="left:90px;top:420px">
+    <div class="head" style="font-size:124px">Marshals<br><span class="y">wanted.</span></div>
+    <div class="mono" style="font-size:26px;margin-top:30px;opacity:.85">Give a morning · best view of the race</div>
+  </div>
+  <div class="abs center mono y" style="bottom:70px;font-size:24px">Volunteer: <span data-k="url"></span></div>
 </section>
 
 <!-- 9–12. PROFILE PICTURES 1:1. Platforms crop to a circle: keep content inside the centre circle. -->
