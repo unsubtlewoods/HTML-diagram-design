@@ -99,3 +99,40 @@ Who's in? Tag your running buddy 👇
 - Don't name a prize, closing date or entry mechanic until they're decided. The copy only promises that a competition will run when entries open.
 - Create the Facebook event (with `fb-event-cover`) the same day, so "Interested" clicks start collecting.
 - Before you announce the competition itself, check the platform rules: Instagram's promotion guidelines require the post to say Instagram doesn't sponsor or endorse it, and to give the terms (who can enter, the closing date, how the winner is picked).
+
+## Save the date: tag-a-buddy version
+
+**Images:** `out/feed-save-the-date-buddy.png` (feed, 4:5) and `out/story-save-the-date-buddy.png` (story, 9:16). Two runners, labelled "You" and "@ your buddy", with the date and the competition teaser. Use it as a second date post a few days after the first, or post it instead of the first.
+
+### Instagram caption
+
+```
+Save the date… and your running buddy. 👯‍♀️
+
+The Lakes 10K is back on Saturday 11 September 2027 in Blessington, Co. Wicklow.
+
+Tag the person you're running it with and lock it in now. 👇
+
+When entries open, we're running a competition to win your entry, so keep notifications on. 🔔
+
+#TheLakes10K #SaveTheDate #Blessington #WicklowRunning #10K
+```
+
+### Facebook post
+
+```
+Save the date… and your running buddy! 📅
+
+The Lakes 10K is on Saturday 11 September 2027 in Blessington, Co. Wicklow.
+
+Tag the person you're running it with 👇 When entries open, we'll be running a competition to win your entry.
+
+#TheLakes10K #WicklowRunning
+```
+
+### Story
+
+- Post `story-save-the-date-buddy.png` and add a **mention sticker** over "@ your buddy", or ask followers to reshare it and tag their buddy there.
+- Add the **countdown sticker** (Sat 11 Sep 2027) in the clear space at the bottom.
+
+**Note:** don't tell people that tagging enters them into the competition. The competition hasn't started, so tags on this post can't count towards it.
