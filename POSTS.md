@@ -58,3 +58,44 @@ On Facebook, use 2–3 tags.
 - Before posting, search #TheLakes10K on Instagram to check another event isn't already using it.
 - The post says only that the race returns in 2027. Announce the date (Sat 11 Sep 2027) in its own "Save the date" post (`feed-save-the-date`).
 - No club tag in the image, per the brand rule. If you want to credit the organisers, put it in the caption, e.g. "Organised by @<club handle>".
+
+## Date announcement + competition teaser
+
+**Images:** `out/feed-save-the-date.png` (feed, 4:5) and `out/story-save-the-date.png` (story, 9:16). Both show the date and a "Win your entry · competition when entries open" strip. The story leaves the lower third clear for stickers.
+
+### Instagram caption
+
+```
+Save the date. 📅
+
+The Lakes 10K is on Saturday 11 September 2027 in Blessington, Co. Wicklow.
+
+And when entries open, we're running a competition to win your entry. 🏆 Details soon, so keep notifications on. 🔔
+
+Tag the friend you're running it with 👇
+
+#TheLakes10K #SaveTheDate #Blessington #WicklowRunning #10K
+```
+
+### Facebook post
+
+```
+📅 SAVE THE DATE: The Lakes 10K is on Saturday 11 September 2027 in Blessington, Co. Wicklow.
+
+When entries open, we'll be running a competition to win your entry. Follow the page so you don't miss it.
+
+Who's in? Tag your running buddy 👇
+
+#TheLakes10K #WicklowRunning
+```
+
+### Story
+
+- Post `story-save-the-date.png`.
+- Add a **countdown sticker**: "The Lakes 10K", ending Sat 11 Sep 2027. Followers who tap "Remind me" get a notification on race day.
+- Add a **question sticker**, "Who are you bringing? 👀", to warm people up for the competition.
+
+**Notes**
+- Don't name a prize, closing date or entry mechanic until they're decided. The copy only promises that a competition will run when entries open.
+- Create the Facebook event (with `fb-event-cover`) the same day, so "Interested" clicks start collecting.
+- Before you announce the competition itself, check the platform rules: Instagram's promotion guidelines require the post to say Instagram doesn't sponsor or endorse it, and to give the terms (who can enter, the closing date, how the winner is picked).
