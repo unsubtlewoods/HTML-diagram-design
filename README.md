@@ -51,3 +51,13 @@ The race photos below are full-resolution 2026 shots. The logo is still upscaled
 | pfp-logo, pfp-route, pfp-date, pfp-route-yellow | 1080×1080, content inside the centre circle | Profile pictures (Instagram, Facebook, Strava, X crop to a circle). `pfp-preview.png` shows them cropped, at full and ~110px size. |
 | story-back, story-save-the-date, story-save-the-date-buddy, story-std-calendar, story-countdown | 1080×1920 | Stories / Reels cover |
 | fb-event-cover | 1920×1005 | Facebook event header |
+
+## Course board map
+
+`board-route` sits the GPX route on an OpenStreetMap map. `make-map.py` downloads the tiles (zoom 15, about 35 tiles), crops them so the route box in `assets.html` lines up with the roads, and writes `assets/course-map-osm.jpg`:
+
+```bash
+python3 make-map.py assets/course-map-osm.jpg
+```
+
+Run it from a folder you don't mind filling with tile PNGs, and only when the course changes. OpenStreetMap's tile policy forbids bulk downloading. Keep the "© OpenStreetMap contributors" credit on the board.
