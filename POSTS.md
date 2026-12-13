@@ -2,7 +2,7 @@
 
 ## Teaser post: "We're back" (December 2026)
 
-**Images:** `out/feed-back.png` (feed, 4:5) and `out/story-back.png` (story, 9:16). Neither shows a date: both say "2027 · Details soon".
+**Images:** `generated-assets/instagram-feed/feed-back.png` (feed, 4:5) and `generated-assets/stories/story-back.png` (story, 9:16). Neither shows a date: both say "2027 · Details soon".
 
 ### Instagram caption
 
@@ -61,7 +61,7 @@ On Facebook, use 2–3 tags.
 
 ## Date announcement + competition teaser
 
-**Images:** `out/feed-save-the-date.png` (feed, 4:5) and `out/story-save-the-date.png` (story, 9:16). Both show the date and a "Win your entry · competition when entries open" strip. The story leaves the lower third clear for stickers.
+**Images:** `generated-assets/instagram-feed/feed-save-the-date.png` (feed, 4:5) and `generated-assets/stories/story-save-the-date.png` (story, 9:16). Both show the date and a "Win your entry · competition when entries open" strip. The story leaves the lower third clear for stickers.
 
 ### Instagram caption
 
@@ -102,7 +102,7 @@ Who's in? Tag your running buddy 👇
 
 ## Save the date: tag-a-buddy version
 
-**Images:** `out/feed-save-the-date-buddy.png` (feed, 4:5) and `out/story-save-the-date-buddy.png` (story, 9:16). Two runners, labelled "You" and "@ your buddy", with the date and the competition teaser. Use it as a second date post a few days after the first, or post it instead of the first.
+**Images:** `generated-assets/instagram-feed/feed-save-the-date-buddy.png` (feed, 4:5) and `generated-assets/stories/story-save-the-date-buddy.png` (story, 9:16). Two runners, labelled "You" and "@ your buddy", with the date and the competition teaser. Use it as a second date post a few days after the first, or post it instead of the first.
 
 ### Instagram caption
 
@@ -139,7 +139,7 @@ Tag the person you're running it with 👇 When entries open, we'll be running a
 
 ## Save the date: calendar style (no competition)
 
-**Images:** `out/feed-std-calendar.png` (feed, 4:5) and `out/story-std-calendar.png` (story, 9:16).
+**Images:** `generated-assets/instagram-feed/feed-std-calendar.png` (feed, 4:5) and `generated-assets/stories/story-std-calendar.png` (story, 9:16).
 
 ### Instagram caption
 

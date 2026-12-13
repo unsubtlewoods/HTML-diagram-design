@@ -1,6 +1,6 @@
 # The Lakes 10K 2027: promo pack
 
-- `out/`: rendered PNGs (2x). The A4 poster is 2480×3508, which is print-ready at 300 dpi.
+- `generated-assets/`: rendered PNGs (2x), sorted into `instagram-feed/`, `stories/`, `facebook/`, `print/`, `profile-pictures/` and `christmas/`. `node render.js` rewrites them. The A4 poster is 2480×3508, which is print-ready at 300 dpi.
 - `assets.html`: every design, in the chosen **Route** style (topographic lake contours, the real course traced from the 2026 Strava GPX (`assets/route.js`) with km markers 1–9, start and finish, Space Grotesk / Space Mono). Wide photos sit under a maroon gradient (`.bleed`) so the route still reads on top; single-person photos go in yellow-ringed circles with the face centred. Colours are in `:root`; race details are in the `RACE` block at the bottom.
 - `STRATEGY.md`: the promotion plan and timeline.
 - `POSTS.md`: ready-to-paste captions and hashtags (teaser post so far).
