@@ -136,3 +136,35 @@ Tag the person you're running it with 👇 When entries open, we'll be running a
 - Add the **countdown sticker** (Sat 11 Sep 2027) in the clear space at the bottom.
 
 **Note:** don't tell people that tagging enters them into the competition. The competition hasn't started, so tags on this post can't count towards it.
+
+## Save the date: calendar style (no competition)
+
+**Images:** `out/feed-std-calendar.png` (feed, 4:5) and `out/story-std-calendar.png` (story, 9:16).
+
+### Instagram caption
+
+```
+📅 Save the date: Saturday 11 September 2027.
+
+The Lakes 10K returns to Blessington, Co. Wicklow. 10 km of lake views, quiet country roads and a finish-line buzz you won't forget.
+
+Put it in the calendar now, and start dreaming about that PB. 🏃‍♂️💨
+
+Entry details coming soon. Follow us so you're first to know. 🔔
+
+#TheLakes10K #SaveTheDate #Blessington #WicklowRunning #10K
+```
+
+### Facebook post
+
+```
+📅 SAVE THE DATE: The Lakes 10K is on Saturday 11 September 2027 in Blessington, Co. Wicklow.
+
+Pop it in the calendar now. Entry details coming soon, so follow the page to be first to hear.
+
+#TheLakes10K #WicklowRunning
+```
+
+### Story
+
+- Post `story-std-calendar.png` and add a **countdown sticker** ("The Lakes 10K", ending Sat 11 Sep 2027) in the space below the location line.
