@@ -75,6 +75,31 @@
     <div style="margin-top:30px"><span class="chip solid mono" style="font-size:28px">Win your entry · competition when entries open</span></div>
   </div>
 </section>
+<!-- Course board: route map + elevation profile (A4 landscape at 300 dpi; scales up for a printed board) -->
+<section class="art" id="board-route" style="width:1754px;height:1240px;" data-lakes="0.62,0.4 0.9,0.15" data-box="660,150,1000" data-elev="720,900,950,220">
+  <div class="abs" style="left:0;top:0;bottom:0;width:560px;background:rgba(0,0,0,.18)"></div>
+  <svg class="topo"></svg>
+  <img class="logo" src="assets/lakes10k-logo.png" style="top:60px;left:280px;width:440px">
+  <div class="abs" style="left:60px;top:360px;right:1254px">
+    <div class="head y" style="font-size:180px;letter-spacing:-.04em;white-space:nowrap">10 KM</div>
+    <div class="mono" style="font-size:24px;margin-top:16px">Course map · 2027</div>
+    <div class="mono" style="font-size:26px;margin-top:50px;line-height:2.1">
+      <div style="border-top:2px solid var(--contour);display:flex;justify-content:space-between"><span style="opacity:.7">Distance</span><span>10.0 km</span></div>
+      <div style="border-top:2px solid var(--contour);display:flex;justify-content:space-between"><span style="opacity:.7">Elevation gain</span><span>51 m</span></div>
+      <div style="border-top:2px solid var(--contour);display:flex;justify-content:space-between"><span style="opacity:.7">Highest point</span><span>220 m</span></div>
+      <div style="border-top:2px solid var(--contour);border-bottom:2px solid var(--contour);display:flex;justify-content:space-between"><span style="opacity:.7">Lowest point</span><span>188 m</span></div>
+    </div>
+  </div>
+  <div class="abs" style="left:60px;bottom:70px;right:1254px">
+    <div class="mono" style="font-size:24px;opacity:.7">Start</div>
+    <div class="head y" style="font-size:72px;margin-top:10px;white-space:nowrap" data-k="time"></div>
+    <div class="mono" style="font-size:24px;margin-top:18px;opacity:.85" data-k="date"></div>
+  </div>
+  <div class="abs mono" style="left:640px;top:60px;font-size:24px;opacity:.85">Route and elevation</div>
+  <div class="abs mono" style="right:80px;top:60px;font-size:24px;text-align:center">▲<br>N</div>
+  <div class="abs mono" style="right:80px;top:800px;font-size:20px;text-align:right"><div style="width:285px;height:10px;border:2px solid var(--white);border-top:0;margin-bottom:8px"></div>1 km</div>
+</section>
+
 <!-- Save-the-date alternates (no competition), for a varied grid -->
 <section class="art" id="feed-std-photo" style="width:1080px;height:1350px;--contour:transparent" data-lakes="0.5,0.5">
   <div class="bleed" style="inset:0;background-image:linear-gradient(rgba(102,0,0,.85) 0%,rgba(102,0,0,.1) 22%,rgba(102,0,0,.15) 48%,rgba(102,0,0,1) 70%),url(assets/photo-start-line.jpg);background-size:cover;background-position:center,60% 30%"></div>
@@ -358,6 +383,7 @@
 </section>
 
 <script src="assets/route.js"></script>
+<script src="assets/elevation.js"></script>
 <script>
   // Race details: update here when confirmed, then run: node render.js
   const RACE = {
@@ -420,6 +446,18 @@
       if (labels && end && idx) { const t = mk('text', { x: p.x + (km ? 30 : -30), y: p.y + (km ? 44 : 8), fill: 'var(--yellow)', 'font-size': 22, 'text-anchor': km ? 'start' : 'end', 'font-family': 'Space Mono' }); t.textContent = km ? 'FINISH' : 'START'; svg.append(t); }
       if (labels && !end) { const q = art.out ? art.out(p) : { x: p.x, y: p.y - 26 }; const t = mk('text', { x: q.x, y: q.y, fill: 'var(--yellow)', 'font-size': 24, 'text-anchor': 'middle', 'font-family': 'Space Mono' }); t.textContent = km; svg.append(t); }
     }
+  }
+  // Elevation profile (assets/elevation.js) into data-elev="x,y,width,height", with km and metre axes.
+  for (const art of document.querySelectorAll('[data-elev]')) {
+    const svg = art.querySelector('svg.topo'), [x, y, w, h] = art.dataset.elev.split(',').map(Number);
+    const lo = Math.floor(ELEV.min / 10) * 10, hi = Math.ceil(ELEV.max / 10) * 10, n = ELEV.pts.length - 1;
+    const X = i => x + i / n * w, Y = e => y + h - (e - lo) / (hi - lo) * h;
+    const txt = (tx, ty, s, anchor) => { const t = mk('text', { x: tx, y: ty, fill: 'var(--white)', opacity: .75, 'font-size': 20, 'text-anchor': anchor, 'font-family': 'Space Mono' }); t.textContent = s; svg.append(t); };
+    for (let e = lo; e <= hi; e += 10) { svg.append(mk('line', { x1: x, x2: x + w, y1: Y(e), y2: Y(e), stroke: 'var(--contour)', 'stroke-width': 2 })); txt(x - 16, Y(e) + 7, e + ' m', 'end'); }
+    for (let km = 0; km <= 10; km++) txt(x + km * 1000 / (ELEV.km * 1000) * w, y + h + 40, km + (km === 10 ? ' km' : ''), 'middle');
+    const line = ELEV.pts.map((e, i) => (i ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(e).toFixed(1)).join('');
+    svg.append(mk('path', { d: line + `L${x + w} ${y + h}L${x} ${y + h}Z`, fill: 'var(--yellow)', opacity: .18 }));
+    svg.append(mk('path', { d: line, fill: 'none', stroke: 'var(--yellow)', 'stroke-width': 6, 'stroke-linejoin': 'round' }));
   }
 </script>
 </body>

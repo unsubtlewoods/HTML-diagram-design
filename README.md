@@ -45,6 +45,7 @@ The race photos below are full-resolution 2026 shots. The logo is still upscaled
 | File | Size | Use |
 |---|---|---|
 | poster-a4 | A4 | Print, noticeboards |
+| board-route | A4 landscape (scales up) | Course map + elevation board for race HQ, website, race-week post |
 | feed-back, feed-save-the-date, feed-save-the-date-buddy, feed-std-photo, feed-std-yellow, feed-std-calendar, feed-race-week, feed-every-age, feed-course, feed-volunteers | 1080×1350 | Instagram/Facebook feed |
 | feed-early-bird, feed-tag-a-friend | 1080×1080 | Feed |
 | pfp-logo, pfp-route, pfp-date, pfp-route-yellow | 1080×1080, content inside the centre circle | Profile pictures (Instagram, Facebook, Strava, X crop to a circle). `pfp-preview.png` shows them cropped, at full and ~110px size. |

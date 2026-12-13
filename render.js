@@ -6,7 +6,7 @@ const { mkdirSync } = require('node:fs');
 
 const dir = __dirname + '/';
 const file = process.argv[2] || 'assets.html', out = process.argv[3] || 'generated-assets';
-const SORT = [['xmas-', 'christmas'], ['poster-', 'print'], ['feed-', 'instagram-feed'], ['story-', 'stories'], ['fb-', 'facebook'], ['pfp-', 'profile-pictures']];
+const SORT = [['xmas-', 'christmas'], ['poster-', 'print'], ['board-', 'print'], ['feed-', 'instagram-feed'], ['story-', 'stories'], ['fb-', 'facebook'], ['pfp-', 'profile-pictures']];
 const sub = id => (SORT.find(([p]) => id.startsWith(p)) || [, ''])[1];
 (async () => {
 mkdirSync(dir + out, { recursive: true });
