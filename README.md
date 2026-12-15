@@ -34,6 +34,7 @@ The race photos below are full-resolution 2026 shots, and the logo comes from th
 | `assets/photo-marshal-thumbs.jpg` | 2026 (2000 px): marshal giving a thumbs-up → feed-volunteers |
 | `assets/photo-poster/road/start/finish.jpg` | Old low-res drafts, used only by `proposals.html` |
 | `assets/qr.svg` | Regenerate when the entry link is final |
+| `assets/lakes-10k-2026.gpx` | The 2026 course GPX (Strava export, 10.04 km). Source for `route.js`, `elevation.js` and the course board. |
 | `assets/route.js` | Course map. Re-trace if the 2027 course changes (points every 25 m, normalised 0–1). |
 
 ## Christmas gift proofs
