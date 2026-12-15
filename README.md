@@ -14,11 +14,11 @@ node render.js
 
 ## Swap in the original images
 
-The race photos below are full-resolution 2026 shots. The logo is still upscaled from a Canva thumbnail (draft quality); replace it with the original file, keeping the name:
+The race photos below are full-resolution 2026 shots, and the logo comes from the original artwork. To swap an image, replace the file and keep its name:
 
 | File | Source |
 |---|---|
-| `assets/lakes10k-logo.png` | The Lakes 10K bridge logo (transparent PNG preferred) |
+| `assets/lakes10k-logo.png` | The Lakes 10K bridge logo: transparent PNG, 4327×1516, made from the original artwork in `assets/lakes10k-logo-original.pdf` (Illustrator PDF) with its maroon background removed |
 | `assets/photo-medal-pair.jpg` | 2026 photo (full res): two runners with medal → tag-a-friend |
 | `assets/photo-runner-road.jpg` | 2026 photo (full res): runner on course → feed-back, tag-a-friend |
 | `assets/photo-finisher-smile.jpg` | 2026 photo (full res): finisher with medal → story-back |

@@ -81,4 +81,4 @@
 - [ ] Entry fee and early bird price/quota
 - [ ] Entry URL / short link → regenerate the QR (`assets/qr.svg`)
 - [ ] County championship hosting confirmed?
-- [ ] Swap the draft images for the originals (see README)
+- [x] Swap the draft images for the originals (see README)
