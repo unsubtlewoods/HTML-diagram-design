@@ -171,18 +171,18 @@ Pop it in the calendar now. Entry details coming soon, so follow the page to be 
 
 ## Save the date: photo carousel (entries opening soon + early bird)
 
-**Images:** carousel `generated-assets/instagram-feed/feed-photo-std-1.png`, `-2.png`, `-3.png` (feed, 4:5, post in that order) and `generated-assets/stories/story-photo-trio.png` (story, 9:16).
+**Images:** carousel `generated-assets/instagram-feed/feed-photo-std-1.png`, `-2.png`, `-3.png` (feed, 4:5, post in that order: entries soon, early bird, date) and `generated-assets/stories/story-photo-trio.png` (story, 9:16).
 
 Fill in the early bird price and opening date before posting. "First 50" is a placeholder on slide 3 and the story; change it in `assets.html` if the offer differs.
 
 ### Instagram caption
 
 ```
-Sat 11 September 2027. The Lakes 10K is back. 🏞️
+Entries for The Lakes 10K open soon. 🎟️
 
-Same lake. Same roads. Same Blessington welcome for every runner, walker and pusher on the start line.
+The first 50 places get the early bird price. 🐦 Turn on post notifications so you don't miss it.
 
-Entries open soon, and the first 50 places get the early bird price. 🐦 Turn on post notifications so you don't miss it.
+Same lake. Same roads. Same Blessington welcome, on Saturday 11 September 2027. 🏞️
 
 Swipe for the details 👉
 
@@ -192,10 +192,9 @@ Swipe for the details 👉
 ### Facebook post
 
 ```
-📅 Saturday 11 September 2027: The Lakes 10K returns to Blessington, Co. Wicklow.
-
-🎟️ Entries open soon.
+🎟️ Entries for The Lakes 10K open soon.
 🐦 Early bird price for the first 50 places.
+📅 Race day: Saturday 11 September 2027, Blessington, Co. Wicklow.
 
 Follow the page to hear the moment entries go live.
 

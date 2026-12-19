@@ -31,9 +31,9 @@ The race photos below are full-resolution 2026 shots, and the logo comes from th
 | `assets/photo-runner-headband.jpg` | 2026 (2000 px): laughing runner in a headband → feed-every-age |
 | `assets/photo-runner-veteran.jpg` | 2026 (2000 px): veteran runner, focused → feed-every-age |
 | `assets/photo-runner-bend.jpg` | 2026 (2000 px): runner on a bend with others behind → feed-course |
-| `assets/photo-runner-4025.jpg` | 2026: runner 4025 on a wet country road → feed-photo-std-1, story-photo-trio |
-| `assets/photo-daniels-voyage.jpg` | 2026: Daniel's Voyage team → feed-photo-std-2, story-photo-trio |
-| `assets/photo-sanctuary-runners.jpg` | 2026: Sanctuary Runners group → feed-photo-std-3, story-photo-trio |
+| `assets/photo-runner-4025.jpg` | 2026: runner 4025 on a wet country road → feed-photo-std-3, story-photo-trio |
+| `assets/photo-daniels-voyage.jpg` | 2026: Daniel's Voyage team → feed-photo-std-1, story-photo-trio |
+| `assets/photo-sanctuary-runners.jpg` | 2026: Sanctuary Runners group → feed-photo-std-2, story-photo-trio |
 | `assets/photo-marshal-thumbs.jpg` | 2026 (2000 px): marshal giving a thumbs-up → feed-volunteers |
 | `assets/photo-poster/road/start/finish.jpg` | Old low-res drafts, used only by `proposals.html` |
 | `assets/qr.svg` | Regenerate when the entry link is final |
