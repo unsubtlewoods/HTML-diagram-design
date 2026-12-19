@@ -168,3 +168,40 @@ Pop it in the calendar now. Entry details coming soon, so follow the page to be 
 ### Story
 
 - Post `story-std-calendar.png` and add a **countdown sticker** ("The Lakes 10K", ending Sat 11 Sep 2027) in the space below the location line.
+
+## Save the date: photo carousel (entries opening soon + early bird)
+
+**Images:** carousel `generated-assets/instagram-feed/feed-photo-std-1.png`, `-2.png`, `-3.png` (feed, 4:5, post in that order) and `generated-assets/stories/story-photo-trio.png` (story, 9:16).
+
+Fill in the early bird price and opening date before posting. "First 50" is a placeholder on slide 3 and the story; change it in `assets.html` if the offer differs.
+
+### Instagram caption
+
+```
+Sat 11 September 2027. The Lakes 10K is back. 🏞️
+
+Same lake. Same roads. Same Blessington welcome for every runner, walker and pusher on the start line.
+
+Entries open soon, and the first 50 places get the early bird price. 🐦 Turn on post notifications so you don't miss it.
+
+Swipe for the details 👉
+
+#TheLakes10K #Blessington #WicklowRunning #IrishRunning #10K
+```
+
+### Facebook post
+
+```
+📅 Saturday 11 September 2027: The Lakes 10K returns to Blessington, Co. Wicklow.
+
+🎟️ Entries open soon.
+🐦 Early bird price for the first 50 places.
+
+Follow the page to hear the moment entries go live.
+
+#TheLakes10K #WicklowRunning
+```
+
+### Story
+
+- Post `story-photo-trio.png` with a **link sticker** (entry page, once live) or a **"Notify me" countdown sticker** for the entry opening time, placed over the bottom photo.

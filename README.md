@@ -31,6 +31,9 @@ The race photos below are full-resolution 2026 shots, and the logo comes from th
 | `assets/photo-runner-headband.jpg` | 2026 (2000 px): laughing runner in a headband → feed-every-age |
 | `assets/photo-runner-veteran.jpg` | 2026 (2000 px): veteran runner, focused → feed-every-age |
 | `assets/photo-runner-bend.jpg` | 2026 (2000 px): runner on a bend with others behind → feed-course |
+| `assets/photo-runner-4025.jpg` | 2026: runner 4025 on a wet country road → feed-photo-std-1, story-photo-trio |
+| `assets/photo-daniels-voyage.jpg` | 2026: Daniel's Voyage team → feed-photo-std-2, story-photo-trio |
+| `assets/photo-sanctuary-runners.jpg` | 2026: Sanctuary Runners group → feed-photo-std-3, story-photo-trio |
 | `assets/photo-marshal-thumbs.jpg` | 2026 (2000 px): marshal giving a thumbs-up → feed-volunteers |
 | `assets/photo-poster/road/start/finish.jpg` | Old low-res drafts, used only by `proposals.html` |
 | `assets/qr.svg` | Regenerate when the entry link is final |
@@ -47,10 +50,10 @@ The race photos below are full-resolution 2026 shots, and the logo comes from th
 |---|---|---|
 | poster-a4 | A4 | Print, noticeboards |
 | board-route | A4 landscape (scales up) | Course map + elevation board for race HQ, website, race-week post |
-| feed-back, feed-save-the-date, feed-save-the-date-buddy, feed-std-photo, feed-std-yellow, feed-std-calendar, feed-race-week, feed-every-age, feed-course, feed-volunteers | 1080×1350 | Instagram/Facebook feed |
+| feed-back, feed-save-the-date, feed-save-the-date-buddy, feed-std-photo, feed-std-yellow, feed-std-calendar, feed-photo-std-1/2/3, feed-race-week, feed-every-age, feed-course, feed-volunteers | 1080×1350 | Instagram/Facebook feed |
 | feed-early-bird, feed-tag-a-friend | 1080×1080 | Feed |
 | pfp-logo, pfp-route, pfp-date, pfp-route-yellow | 1080×1080, content inside the centre circle | Profile pictures (Instagram, Facebook, Strava, X crop to a circle). `pfp-preview.png` shows them cropped, at full and ~110px size. |
-| story-back, story-save-the-date, story-save-the-date-buddy, story-std-calendar, story-countdown | 1080×1920 | Stories / Reels cover |
+| story-back, story-save-the-date, story-save-the-date-buddy, story-std-calendar, story-photo-trio, story-countdown | 1080×1920 | Stories / Reels cover |
 | fb-event-cover | 1920×1005 | Facebook event header |
 
 ## Course board map
