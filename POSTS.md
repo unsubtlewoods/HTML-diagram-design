@@ -173,7 +173,7 @@ Pop it in the calendar now. Entry details coming soon, so follow the page to be 
 
 **Images:** carousel `generated-assets/instagram-feed/feed-photo-std-1.png`, `-2.png`, `-3.png` (feed, 4:5, post in that order: entries soon, early bird, date) and `generated-assets/stories/story-photo-trio.png` (story, 9:16).
 
-Fill in the early bird price and opening date before posting. "First 50" is a placeholder on slide 3 and the story; change it in `assets.html` if the offer differs.
+Fill in the early bird price and opening date before posting. "First 50" is a placeholder on slide 2 and the story; change it in `assets.html` if the offer differs.
 
 ### Instagram caption
 
